@@ -1,0 +1,66 @@
+{
+    "key": "group_wisteria_front_page_content",
+    "title": "Front Page Content",
+    "fields": [
+        {
+            "key": "field_wisteria_fp_hero_title",
+            "label": "Hero Title",
+            "name": "hero_title",
+            "type": "text",
+            "instructions": "Main heading in the hero slider.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "Найкращий магазин косметики",
+            "placeholder": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_wisteria_fp_hero_text",
+            "label": "Hero Text",
+            "name": "hero_text",
+            "type": "textarea",
+            "instructions": "Short supporting copy below the hero title.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "100% натуральні інгредієнти без синтетичних добавок – ідеально для чутливої шкіри.",
+            "rows": 3
+        },
+        {
+            "key": "field_wisteria_fp_hero_button_text",
+            "label": "Hero Button Text",
+            "name": "hero_button_text",
+            "type": "text",
+            "instructions": "CTA text in the hero.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "В каталог",
+            "maxlength": ""
+        },
+        {
+            "key": "field_wisteria_fp_hero_button_link",
+            "label": "Hero Button Link",
+            "name": "hero_button_link",
+            "type": "url",
+            "instructions": "Destination for the hero CTA.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            { "param": "page_template", "operator": "==", "value": "front-page.php" }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1721000001
+}
