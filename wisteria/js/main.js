@@ -541,32 +541,42 @@ function authModalInit() {
   const dialog = modal.querySelector('.modal__dialog');
   const title = modal.querySelector('#authModalTitle');
   const tabButtons = modal.querySelectorAll('[data-auth-tab]');
-  const panelLogin = modal.querySelector('#authPanelLogin');
-  const panelRegister = modal.querySelector('#authPanelRegister');
+  const panels = {
+    login: modal.querySelector('#authPanelLogin'),
+    register: modal.querySelector('#authPanelRegister'),
+    reset: modal.querySelector('#authPanelReset'),
+  };
+  const titles = {
+    login: 'Вхід',
+    register: 'Реєстрація',
+    reset: 'Відновлення паролю',
+  };
 
   function lockScroll(lock) {
     document.documentElement.style.overflow = lock ? 'hidden' : '';
   }
 
   function setTab(nextTab) {
-    const isLogin = nextTab === 'login';
+    const activeTab = titles[nextTab] ? nextTab : 'login';
 
     tabButtons.forEach((btn) => {
-      const active = btn.getAttribute('data-auth-tab') === nextTab;
+      const active = btn.getAttribute('data-auth-tab') === activeTab;
       btn.setAttribute('aria-selected', active ? 'true' : 'false');
     });
 
-    if (panelLogin) panelLogin.hidden = !isLogin;
-    if (panelRegister) panelRegister.hidden = isLogin;
+    Object.entries(panels).forEach(([key, panel]) => {
+      if (!panel) return;
+      panel.hidden = key !== activeTab;
+    });
 
-    if (title) title.textContent = isLogin ? 'Вхід' : 'Реєстрація';
+    if (title) title.textContent = titles[activeTab];
   }
 
   function openModal(initialTab) {
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     lockScroll(true);
-    setTab(initialTab === 'login' ? 'login' : 'register');
+    setTab(titles[initialTab] ? initialTab : 'login');
     if (dialog) setTimeout(() => dialog.focus(), 0);
   }
 

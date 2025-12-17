@@ -1,0 +1,19 @@
+/*
+Theme Name: Wisteria Storefront
+Theme URI: https://example.com/wisteria
+Author: Wisteria Team
+Author URI: https://example.com
+Description: Custom storefront theme optimized for WordPress, WooCommerce, Polylang, and ACF using the Wisteria design system.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wisteria
+*/
+
+:root {
+  --wisteria-font-base: 'Montserrat', 'Montserrat Alternates', sans-serif;
+}
+
+body {
+  font-family: var(--wisteria-font-base);
+}

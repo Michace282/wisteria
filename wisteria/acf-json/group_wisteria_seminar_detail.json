@@ -1,0 +1,408 @@
+{
+    "key": "group_wisteria_seminar_detail",
+    "title": "Seminar Detail",
+    "fields": [
+        {
+            "key": "field_wisteria_seminar_subtitle",
+            "label": "Subtitle",
+            "name": "seminar_subtitle",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Short eyebrow or category text shown above the title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Навчальні семінари",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_hero_image",
+            "label": "Hero Image",
+            "name": "seminar_hero_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Primary photo for the seminar hero block.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "large",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_wisteria_seminar_date",
+            "label": "Date",
+            "name": "seminar_date",
+            "aria-label": "",
+            "type": "date_picker",
+            "instructions": "Seminar date (displayed as provided).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "display_format": "d.m.Y",
+            "return_format": "d.m.Y",
+            "first_day": 1
+        },
+        {
+            "key": "field_wisteria_seminar_time",
+            "label": "Time",
+            "name": "seminar_time",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Time range for the seminar (e.g., \"9:00 - 16:00\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "9:00 - 16:00"
+        },
+        {
+            "key": "field_wisteria_seminar_location",
+            "label": "Location",
+            "name": "seminar_location",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "City or address for the session.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "м. Київ",
+            "maxlength": "",
+            "placeholder": "м. Київ"
+        },
+        {
+            "key": "field_wisteria_seminar_price",
+            "label": "Price",
+            "name": "seminar_price",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Price or status (e.g., \"2000 грн\" or \"Безкоштовно\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "2000 грн",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_gallery",
+            "label": "Gallery",
+            "name": "seminar_gallery",
+            "aria-label": "",
+            "type": "gallery",
+            "instructions": "Up to three photos to show in the seminar header gallery.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "insert": "append",
+            "library": "all",
+            "min": "",
+            "max": 3,
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_wisteria_seminar_audience",
+            "label": "Audience",
+            "name": "seminar_audience",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Short description of who the seminar is for.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_program",
+            "label": "Program Points",
+            "name": "seminar_program",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Bullet list of the program agenda.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add program item",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_wisteria_seminar_program_item",
+                    "label": "Item",
+                    "name": "item",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_wisteria_seminar_program"
+                }
+            ]
+        },
+        {
+            "key": "field_wisteria_seminar_outcomes",
+            "label": "Learning Outcomes",
+            "name": "seminar_outcomes",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "List what attendees will learn.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add outcome",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_wisteria_seminar_outcome_item",
+                    "label": "Outcome",
+                    "name": "item",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_wisteria_seminar_outcomes"
+                }
+            ]
+        },
+        {
+            "key": "field_wisteria_seminar_speaker",
+            "label": "Speaker Name",
+            "name": "seminar_speaker_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main speaker or trainer.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_speaker_role",
+            "label": "Speaker Role",
+            "name": "seminar_speaker_role",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Short description of the speaker's role.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_speaker_photo",
+            "label": "Speaker Photo",
+            "name": "seminar_speaker_photo",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Portrait of the speaker.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_wisteria_seminar_cta_label",
+            "label": "CTA Label",
+            "name": "seminar_cta_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Button text for the registration CTA.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Зареєструватися",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_cta_link",
+            "label": "CTA Link",
+            "name": "seminar_cta_link",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Destination for the registration CTA.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_payment_label",
+            "label": "Payment Button Label",
+            "name": "seminar_payment_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional label for the secondary payment button.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Перейти до оплати",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wisteria_seminar_payment_link",
+            "label": "Payment Button Link",
+            "name": "seminar_payment_link",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Optional URL for the payment/checkout step.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-seminar-open.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1720800000
+}
