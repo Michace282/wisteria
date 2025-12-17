@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>product name | Wisteria</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account">
+              <span class="header-icon__glyph" aria-hidden="true">👤</span>
+            </button>
+  
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <main class="product-cart-page">
+    <section class="product-cart">
+  
+<!-- ===== TOP: Gallery + Info ===== -->
+<div class="product-cart__top">
+
+  <!-- MOBILE TITLE (<=1170px only) -->
+  <h1 class="product-cart__title product-cart__title--mobile">
+    Відновлююча сироватка для кінчиків волосся
+  </h1>
+
+  <!-- Gallery (510x456) -->
+  <div class="product-cart__gallery">
+    <button class="product-cart__fav" type="button" aria-label="Add to favorites">♥</button>
+
+    <div class="product-cart__thumbs">
+      <button class="product-cart__thumb is-active" type="button" data-img="img/product-1.jpg" aria-label="Preview 1">
+        <img src="img/product-1.jpg" alt="thumb 1">
+      </button>
+      <button class="product-cart__thumb" type="button" data-img="img/product-2.jpg" aria-label="Preview 2">
+        <img src="img/product-2.jpg" alt="thumb 2">
+      </button>
+    </div>
+
+    <div class="product-cart__main-img">
+      <img id="productCartMainImage" src="img/product-1.jpg" alt="Product image">
+    </div>
+  </div>
+
+  <!-- Info -->
+  <div class="product-cart__info">
+
+    <div class="product-cart__title-row">
+      <!-- DESKTOP TITLE -->
+      <h1 class="product-cart__title product-cart__title--desktop">
+        Відновлююча сироватка для кінчиків волосся
+      </h1>
+
+      <div class="product-cart__stock product-cart__stock--in">Товар в наявності</div>
+    </div>
+
+    <div class="product-cart__rating">
+      <span class="product-cart__stars" aria-hidden="true">★★★★☆</span>
+      <span class="product-cart__reviews-count">10</span>
+    </div>
+
+    <div class="product-cart__meta">
+      <div class="product-cart__meta-item">
+        <span class="product-cart__meta-label">Бренд:</span>
+        <a class="product-cart__meta-link" href="#">Alphascience</a>
+      </div>
+      <div class="product-cart__meta-item">
+        <span class="product-cart__meta-label">Артикул:</span>
+        <span class="product-cart__meta-value">692494</span>
+      </div>
+    </div>
+
+    <div class="product-cart__price-row">
+      <div class="product-cart__price">3 600 грн.</div>
+      <div class="product-cart__old-price">4 500 грн.</div>
+    </div>
+
+    <div class="product-cart__volumes" aria-label="Volume">
+      <button class="product-cart__volume-btn is-active" type="button" data-volume="30">30 ml</button>
+      <button class="product-cart__volume-btn" type="button" data-volume="50">50 ml</button>
+      <button class="product-cart__volume-btn" type="button" data-volume="100">100 ml</button>
+    </div>
+
+    <div class="product-cart__buy-row">
+      <div class="product-cart__qty" aria-label="Quantity">
+        <button class="product-cart__qty-btn" type="button" data-qty-minus>-</button>
+        <input class="product-cart__qty-input" type="number" value="1" min="1" inputmode="numeric">
+        <button class="product-cart__qty-btn" type="button" data-qty-plus>+</button>
+      </div>
+
+      <button class="product-cart__buy-btn" type="button">
+        <span class="product-cart__buy-icon" aria-hidden="true">👜</span>
+        купити
+      </button>
+    </div>
+
+  </div>
+</div>
+
+  
+      <div class="product-cart__bottom">
+
+        <!-- LEFT: Tabs -->
+        <div class="product-cart__bottom-left">
+      
+          <div class="product-cart__tabs-head">
+            <button class="product-cart__tab is-active" type="button" data-tab="specs">Характеристики</button>
+            <button class="product-cart__tab" type="button" data-tab="reviews">Відгуки</button>
+            <button class="product-cart__tab product-cart__tab--desc" type="button" data-tab="desc">Опис</button>
+          </div>
+      
+          <div class="product-cart__tabs-body">
+      
+            <!-- Specs -->
+            <div class="product-cart__panel is-active" data-panel="specs">
+              <div class="product-cart__specs">
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Вік</span>
+                  <span class="product-cart__spec-val">18+</span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Бренд</span>
+                  <span class="product-cart__spec-val">Alphascience</span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Серія</span>
+                  <span class="product-cart__spec-val">hair care</span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Група товару</span>
+                  <span class="product-cart__spec-val">сироватка для волосся</span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Призначення</span>
+                  <span class="product-cart__spec-val">
+                    від випадіння волосся, від лупи, відновлення, для блиску, для росту волосся,
+                    зволоження, зміцнення, поліпшення
+                  </span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Обʼєм</span>
+                  <span class="product-cart__spec-val" data-spec-volume>50 ml</span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Спосіб застосування</span>
+                  <span class="product-cart__spec-val">
+                    Наносьте на чисту шкіру голови, приділяючи особливу увагу кореням волосся.
+                    Засіб не потребує змивання. Рекомендується після нанесення масажувати
+                    шкіру голови кілька хвилин мʼякими рухами.
+                  </span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Склад</span>
+                  <span class="product-cart__spec-val">
+                    Aqua, Alcohol, Humulus Lupulus (Hops) Extract, Trehalose, Caffeine,
+                    Wheat Protein, Camellia Sinensis Leaf Extract,
+                    Rosmarinus Officinalis (Rosemary) Leaf Extract.
+                  </span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Тип волосся</span>
+                  <span class="product-cart__spec-val">всі типи волосся, ламке, пошкоджене</span>
+                </div>
+      
+                <div class="product-cart__spec">
+                  <span class="product-cart__spec-key">Зроблено в</span>
+                  <span class="product-cart__spec-val">Україна</span>
+                </div>
+              </div>
+            </div>
+      
+            <!-- Reviews -->
+            <div class="product-cart__panel" data-panel="reviews">
+      
+              <form class="product-cart__review-form" action="#" method="post" novalidate>
+                <label class="product-cart__label">
+                  Рейтинг товара<span class="product-cart__req">*</span>
+                </label>
+      
+                <div class="product-cart__stars-input" data-rating>
+                  <button type="button" class="product-cart__star" data-star="1" aria-label="1 star">★</button>
+                  <button type="button" class="product-cart__star" data-star="2" aria-label="2 stars">★</button>
+                  <button type="button" class="product-cart__star" data-star="3" aria-label="3 stars">★</button>
+                  <button type="button" class="product-cart__star" data-star="4" aria-label="4 stars">★</button>
+                  <button type="button" class="product-cart__star" data-star="5" aria-label="5 stars">★</button>
+                  <input type="hidden" name="rating" value="0" data-rating-value>
+                </div>
+      
+                <label class="product-cart__label">
+                  Коментар<span class="product-cart__req">*</span>
+                  <textarea class="product-cart__textarea" name="comment" required></textarea>
+                </label>
+      
+                <label class="product-cart__label">
+                  Переваги
+                  <input class="product-cart__input" type="text" name="pros">
+                </label>
+      
+                <label class="product-cart__label">
+                  Недоліки
+                  <input class="product-cart__input" type="text" name="cons">
+                </label>
+      
+                <div class="product-cart__two-cols">
+                  <label class="product-cart__label">
+                    Ім'я<span class="product-cart__req">*</span>
+                    <input class="product-cart__input" type="text" name="name" required>
+                  </label>
+      
+                  <label class="product-cart__label">
+                    E-mail<span class="product-cart__req">*</span>
+                    <input class="product-cart__input" type="email" name="email" required>
+                  </label>
+                </div>
+      
+                <button class="product-cart__submit" type="submit">ЗАЛИШИТИ ВІДГУК</button>
+      
+                <p class="product-cart__policy">
+                  Натискаючи на кнопку "Залишити відгук" я погоджуюсь з обробкою моїх персональних даних.
+                </p>
+              </form>
+      
+              <div class="product-cart__reviews-list">
+                <article class="product-cart__review-card">
+                  <div class="product-cart__review-stars" aria-hidden="true">★★★★☆</div>
+                  <p class="product-cart__review-text">Значно, що після зими волосся особливо страждає...</p>
+      
+                  <div class="product-cart__review-cols">
+                    <div>
+                      <div class="product-cart__review-subtitle">Переваги</div>
+                      <div class="product-cart__review-muted">Гарно упаковано</div>
+                    </div>
+                    <div>
+                      <div class="product-cart__review-subtitle">Недоліки</div>
+                      <div class="product-cart__review-muted">Ціна і якість</div>
+                    </div>
+                  </div>
+      
+                  <div class="product-cart__review-footer">
+                    <span>22.10.2021</span><span>|</span><span>Оксана</span>
+                  </div>
+                </article>
+      
+                <article class="product-cart__review-card product-cart__review-card--reply">
+                  <div class="product-cart__review-subtitle">Відповідь</div>
+                  <p class="product-cart__review-muted">Постійне вдосконалення, систематичне навчання...</p>
+                  <div class="product-cart__review-footer">
+                    <span>22.10.2021</span><span>|</span><span>Адміністратор</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+      
+            <!-- Desc as TAB (<=1170px) -->
+            <div class="product-cart__panel product-cart__panel--desc" data-panel="desc">
+              <div class="product-cart__desc product-cart__desc--in-tabs">
+                <h2 class="product-cart__desc-title">Опис</h2>
+      
+                <p class="product-cart__desc-text">
+                  Рідке і тонке, сильно пошкоджене і ламке, тьмяне і позбавлене блиску волосся
+                  потребує інтенсивної терапії. Hillary Multi-active Hop Cones - сироватка, розроблена,
+                  щоб відновити густоту, блиск і шовковистість локонів. «Мультиактивний комплекс» -
+                  це поєднання натуральних інгредієнтів у високій концентрації. Екстракт шишок
+                  хмелю, вітамін К, протеїни пшениці, комплекс амінокислот, кофеїн і екстракт зеленого
+                  чаю - компоненти засобу, який забезпечить оздоровчий ефект.
+                </p>
+      
+                <div class="product-cart__tags">
+                  <span class="product-cart__tag">Теги:</span>
+                  <span class="product-cart__tag">шкіра, вік, сировина, сповіщення, волосся, випадіння</span>
+                </div>
+              </div>
+            </div>
+      
+          </div>
+        </div>
+      
+        <!-- RIGHT: Description (>1170px) -->
+        <div class="product-cart__bottom-right">
+          <div class="product-cart__desc">
+            <h2 class="product-cart__desc-title">Опис</h2>
+      
+            <p class="product-cart__desc-text">
+              Рідке і тонке, сильно пошкоджене і ламке, тьмяне і позбавлене блиску волосся
+              потребує інтенсивної терапії. Hillary Multi-active Hop Cones - сироватка, розроблена,
+              щоб відновити густоту, блиск і шовковистість локонів. «Мультиактивний комплекс» -
+              це поєднання натуральних інгредієнтів у високій концентрації. Екстракт шишок
+              хмелю, вітамін К, протеїни пшениці, комплекс амінокислот, кофеїн і екстракт зеленого
+              чаю - компоненти засобу, який забезпечить оздоровчий ефект.
+            </p>
+      
+            <div class="product-cart__tags">
+              <span class="product-cart__tag">Теги:</span>
+              <span class="product-cart__tag">шкіра, вік, сировина, сповіщення, волосся, випадіння</span>
+            </div>
+          </div>
+        </div>
+      
+      </div>
+      
+      
+  
+    </section>
+  </main>
+    
+
+    <footer class="site-footer">
+
+      <!-- ===================ФУТЕР=================== -->
+      <section class="footer-instagram">
+          <div class="container footer-instagram__container">
+  
+              <div class="footer-instagram__label">
+                  Instagram
+              </div>
+  
+              <div class="footer-instagram__list">
+                <a href="#" class="footer-instagram__item
+                  ">
+                      <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+                  </a>
+
+                  <a href="#" class="footer-instagram__item
+                  ">
+                      <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+                  </a>
+              </div>
+          </div>
+      </section>
+  
+      <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+      <div class="container site-footer__top">
+  
+          <div class="site-footer__col site-footer__col--logo">
+              <div class="footer-logo">
+                  <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+              </div>
+              <p class="site-footer__text">
+                  Профессиональная косметика и<br>
+                  препараты для эстетической медицины.
+              </p>
+          </div>
+  
+          <div class="site-footer__col">
+              <div class="footer-title">Онлайн-магазин</div>
+              <ul class="footer-menu">
+                  <li><a href="#">Мезопрепараты</a></li>
+                  <li><a href="#">Филлеры</a></li>
+                  <li><a href="#">Ботулотоксины</a></li>
+                  <li><a href="#">Препараты для волос</a></li>
+                  <li><a href="#">Альгинатные маски</a></li>
+                  <li><a href="#">Витаминные комплексы</a></li>
+              </ul>
+          </div>
+  
+          <div class="site-footer__col">
+              <div class="footer-title">Про компанию</div>
+              <ul class="footer-menu">
+                  <li><a href="#">Контакты</a></li>
+                  <li><a href="#">Партнёрам</a></li>
+                  <li><a href="#">Бренды</a></li>
+                  <li><a href="#">Блог</a></li>
+                  <li><a href="#">Реквизиты и оферта</a></li>
+              </ul>
+          </div>
+  
+          <div class="site-footer__col site-footer__col--account">
+              <div class="footer-title">Личный кабинет</div>
+              <ul class="footer-menu">
+                  <li><a href="#">Вход</a></li>
+                  <li><a href="#">Регистрация</a></li>
+                  <li><a href="#">Мои заказы</a></li>
+                  <li><a href="#">Избранное</a></li>
+                  <li><a href="#">Уведомления</a></li>
+              </ul>
+  
+              <div class="footer-social">
+                  <a href="#" class="footer-social__item">VK</a>
+                  <a href="#" class="footer-social__item">IG</a>
+                  <a href="#" class="footer-social__item">YT</a>
+              </div>
+  
+              <div class="footer-payments">
+                <button class="pay-img-btn">
+                  <img src="img/apple-pay.png" alt="">
+              </button>
+              
+              <button class="pay-img-btn">
+                <img src="img/google-pay.png" alt="">
+            </button>
+            
+              </div>
+          </div>
+  
+      </div>
+  
+      <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+      <div class="site-footer__bottom">
+          <div class="container site-footer__bottom-inner">
+              <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+              <div class="site-footer__copy">
+                  © <span class="js-current-year">2025</span> WISTERIA
+              </div>
+          </div>
+      </div>
+    </footer>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <title>Про компанiю | Wisteria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <!-- TOP (white) -->
+      <div class="header-top">
+        <div class="container header-top__inner">
+          <!-- Logo -->
+          <a class="header-logo" href="index.html" aria-label="Wisteria home">
+            <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+          </a>
+    
+          <!-- Desktop search (center) -->
+          <form class="header-search header-search--desktop" action="#" method="get" role="search">
+            <label class="sr-only" for="q-desktop">Search</label>
+            <input
+              id="q-desktop"
+              class="header-search__input"
+              type="search"
+              name="q"
+              data-i18n-placeholder="search_placeholder"
+              placeholder="Пошук"
+              autocomplete="off"
+            >
+            <button class="header-search__btn" type="submit" aria-label="Search">
+              <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+            </button>
+          </form>
+    
+          <!-- Right controls -->
+          <div class="header-controls">
+            <!-- Lang switch (desktop only; hidden on <=997px) -->
+            <div class="lang-switch" aria-label="Language switch">
+              <button
+                type="button"
+                class="lang-switch__btn lang-switch__btn--active"
+                data-lang="ua"
+                data-i18n="lang_ua"
+              >укр</button>
+    
+              <span class="lang-switch__divider" aria-hidden="true">|</span>
+    
+              <button
+                type="button"
+                class="lang-switch__btn"
+                data-lang="en"
+                data-i18n="lang_en"
+              >eng</button>
+            </div>
+    
+            <!-- Icons -->
+            <div class="header-icons" aria-label="User actions">
+              <button class="header-icon" type="button" aria-label="Account">
+                <span class="header-icon__glyph" aria-hidden="true">👤</span>
+              </button>
+    
+              <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+                <span class="header-icon__glyph" aria-hidden="true">♡</span>
+              </a>
+              
+    
+              <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+                <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+                <span class="header-icon__badge" aria-label="Cart items">1</span>
+              </a>
+              
+    
+              <!-- Desktop burger (shows on desktop row) -->
+              <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+                <span class="burger-lines" aria-hidden="true">
+                  <span class="burger-line"></span>
+                  <span class="burger-line"></span>
+                  <span class="burger-line"></span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <!-- PINK BAR (mobile: burger + search) -->
+      <div class="header-pinkbar">
+        <div class="container header-pinkbar__inner">
+          <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+            <span class="burger-lines" aria-hidden="true">
+              <span class="burger-line"></span>
+              <span class="burger-line"></span>
+              <span class="burger-line"></span>
+            </span>
+          </button>
+    
+          <form class="header-search header-search--mobile" action="#" method="get" role="search">
+            <label class="sr-only" for="q-mobile">Search</label>
+            <input
+              id="q-mobile"
+              class="header-search__input header-search__input--mobile"
+              type="search"
+              name="q"
+              data-i18n-placeholder="search_placeholder"
+              placeholder="Пошук"
+              autocomplete="off"
+            >
+            <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+              <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    
+      <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+      <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+        <div class="container">
+          <ul class="header-nav__list">
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+  
+<main>
+  <section class="about">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__text">
+          <h2 class="about__title">Про компанію</h2>
+  
+          <!-- верхняя часть текста (над картинкой на мобиле) -->
+          <div class="about__text-top">
+            <p class="about__paragraph">
+              Ми — команда, яка створює косметику з любов’ю до шкіри, науки та краси.
+              Наш бренд народився з бажання поєднати ефективність професійного догляду
+              з ніжністю натуральних компонентів. Ми віримо, що здорова шкіра — це
+              основа справжньої впевненості в собі.
+            </p>
+            <p class="about__paragraph">
+              У кожному нашому продукті — баланс природи та технологій, ретельно
+              підібрані формули та перевірені активні інгредієнти. Ми дбаємо про те,
+              щоб наші засоби підходили навіть найчутливішій шкірі.
+            </p>
+          </div>
+  
+          <!-- нижняя часть текста (под картинкой на мобиле) -->
+          <div class="about__text-bottom">
+            <p class="about__paragraph">
+              Ми тестуємо кожну формулу у власних лабораторіях та співпрацюємо
+              з провідними косметологами. Наші продукти не містять парабенів,
+              сульфатів та штучних барвників. Наша місія — допомогти вам побачити
+              природну красу своєї шкіри та зберегти її здоровою надовго.
+            </p>
+            <p class="about__paragraph">
+              Наш бренд — це гармонія науки, природи та турботи. Краса не повинна
+              бути компромісом. Вона має приносити задоволення, комфорт і впевненість
+              щодня.
+            </p>
+          </div>
+        </div>
+  
+        <div class="about__image-wrap">
+          <img
+            src="img/about-products.jpg"
+            alt="Косметичні засоби бренду"
+            class="about__image"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="benefits">
+    <div class="benefits__image"></div>
+    <div class="benefits__content">
+      <div class="benefits__item">
+        <div class="benefits__icon">
+          <img src="img/benefit-1.png" alt="Результат, який видно">
+        </div>
+        <div class="benefits__text">
+          <h3 class="benefits__title">Результат, який видно</h3>
+          <p class="benefits__desc">
+            Формули створені косметологами 
+та перевірені на ефективність — шкіра 
+стає помітно чистішою та сяючою вже 
+після кількох застосувань.
+          </p>
+        </div>
+      </div>
+  
+      <div class="benefits__item">
+        <div class="benefits__icon">
+          <img src="img/benefit-2.png" alt="Безпечний склад">
+        </div>
+        <div class="benefits__text">
+          <h3 class="benefits__title">Безпечний склад</h3>
+          <p class="benefits__desc">
+            Ми використовуємо сертифіковані інгредієнти без парабенів, сульфатів
+            та агресивних ароматизаторів. Лише те, що працює&nbsp;— без зайвого.
+          </p>
+        </div>
+      </div>
+  
+      <div class="benefits__item">
+        <div class="benefits__icon">
+          <img src="img/benefit-3.png" alt="Турбота з першого дотику">
+        </div>
+        <div class="benefits__text">
+          <h3 class="benefits__title">Турбота з першого дотику</h3>
+          <p class="benefits__desc">
+            Ми не просто продаємо косметику&nbsp;— ми допомагаємо знайти ідеальний
+            догляд саме для твоєї шкіри з урахуванням її потреб і чутливості.
+          </p>
+        </div>
+      </div>
+  
+      <div class="benefits__item">
+        <div class="benefits__icon">
+          <img src="img/benefit-4.png" alt="Бренд з європейською якістю">
+        </div>
+        <div class="benefits__text">
+          <h3 class="benefits__title">Бренд з європейською якістю</h3>
+          <p class="benefits__desc">
+            Виробництво відповідає міжнародним стандартам, а засоби тестуються
+            дерматологами. Ми створюємо косметику салонного рівня для домашнього догляду.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comfort">
+    <div class="container">
+  
+      <h2 class="comfort__title">Наш шлях до вашого комфорту</h2>
+  
+      <p class="comfort__text">
+        Хочемо вражати киян комфортом бізнесу і прагнемо розвивати послуги доставки кореспонденції, передачу даних і юридичний захист ваших прав разом із гуртовими 
+постачальниками. Мета товариства проста: це надання вам продуктів харчування, інновацій та безпрограшних домовленостей. Упевнене поліпшення, динамічне 
+впровадження, професіоналізм гармонійної команди та розробка нових торгових марок забезпечили товариству визнання і провідну роль на ринку України. Завдяки 
+надійним та інноваційним продуктам та послугам, кваліфікованим працівникам і серйозному підходу до новаторства та накопичення, а також кооперації з замовниками та 
+рейтинговими агентствами, товариство відкриває перед Україною нові вигідні рішення. Ми впевнені, що впровадження неперервної інтеграції (робітнича вправність) 
+життєво важливе для розвитку, тому ми постійно виконуємо зобов'язання та разом з тим, відкриті до відкриттів. Одна з ведучих міжнародних компаній здійснює діяльність 
+за наступними напрямками: кредити для малого та середнього бізнесу, розробка програмного забезпечення та телекомунікації. На постійній основі організація застосовує 
+до найменших дрібниць прораховані комп'ютерні технології глобального громадянства, зберігання даних та бізнесу. Незмінно зміцнює позиції широкий вибір продуктів 
+харчування: кімнатні й садові рослини, підприємницька діяльність і мобільний голосовий зв'язок для домашніх улюбленців і стильних особистостей. Хочемо вражати гостей 
+столиці зручністю інновацій і прагнемо розвивати кабельне телебачення, виготовлення ключів і послуги доставки кореспонденції разом із клієнтами. Наша мета проста: це 
+надання вам безпрограшних домовленостей, новаторства та накопичення.
+      </p>
+  
+      <p class="comfort__text">
+        Хочемо вражати киян комфортом бізнесу і прагнемо розвивати послуги доставки кореспонденції, передачу даних і юридичний захист ваших прав разом із гуртовими 
+постачальниками. Мета товариства проста: це надання вам продуктів харчування, інновацій та безпрограшних домовленостей. Упевнене поліпшення, динамічне 
+впровадження, професіоналізм гармонійної команди та розробка нових торгових марок забезпечили товариству визнання і провідну роль на ринку України. Завдяки 
+надійним та інноваційним продуктам та послугам, кваліфікованим працівникам і серйозному підходу до новаторства та накопичення, а також кооперації з замовниками та 
+рейтинговими агентствами, товариство відкриває перед Україною нові вигідні рішення. Ми впевнені, що впровадження неперервної інтеграції (робітнича вправність) 
+життєво важливе для розвитку, тому ми постійно виконуємо зобов'язання та разом з тим, відкриті до відкриттів. Одна з ведучих міжнародних компаній здійснює діяльність 
+за наступними напрямками: кредити для малого та середнього бізнесу, розробка програмного забезпечення та телекомунікації. На постійній основі організація застосовує 
+до найменших дрібниць прораховані комп'ютерні технології глобального громадянства, зберігання даних та бізнесу. 
+      </p>
+  
+    </div>
+  </section>
+
+  <section class="goals">
+    <div class="container">
+      <div class="goals__inner">
+  
+        <!-- ЛЕВАЯ КАРТИНКА -->
+        <div class="goals__col goals__col--image-left">
+          <img
+            src="img/goals-left.jpg"
+            alt="Препарати бренду"
+            class="goals__image"
+          >
+        </div>
+  
+        <!-- ЦЕНТР: ЗАГОЛОВОК + ЦЕЛІ -->
+<div class="goals__col goals__col--content">
+  <h2 class="goals__title">Наші цілі</h2>
+
+  <ul class="goals__list">
+    <li class="goals__item">
+      <img src="img/goals-icon-1.png" alt="" class="goals__icon-img">
+      <p class="goals__text">
+        Підвищувати якість щоденного догляду через інноваційні формули та продумані рішення.
+      </p>
+    </li>
+
+    <li class="goals__item">
+      <img src="img/goals-icon-2.png" alt="" class="goals__icon-img">
+      <p class="goals__text">
+        Поєднувати безпеку й ефективність: засоби без зайвих компонентів, але з максимальною користю.
+      </p>
+    </li>
+
+    <li class="goals__item">
+      <img src="img/goals-icon-3.png" alt="" class="goals__icon-img">
+      <p class="goals__text">
+        Створювати прості, але дієві ритуали догляду, які легко вписуються у ваш ритм життя.
+      </p>
+    </li>
+
+    <li class="goals__item">
+      <img src="img/goals-icon-4.png" alt="" class="goals__icon-img">
+      <p class="goals__text">
+        Розробляти продукти на основі досліджень, щоб кожен міг знайти рішення саме під свою шкіру.
+      </p>
+    </li>
+  </ul>
+</div>
+
+        <!-- ПРАВАЯ КАРТИНКА -->
+        <div class="goals__col goals__col--image-right">
+          <img
+            src="img/goals-right.jpg"
+            alt="Упаковка косметики"
+            class="goals__image"
+          >
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-two">
+    <div class="promo-two__wrap">
+  
+      <div class="promo-two__image"></div>
+  
+      <div class="promo-two__card">
+        <h2 class="promo-two__discount">-20%</h2>
+        <h3 class="promo-two__text">
+          Знижка на всі препарати<br>
+          серії VitaFace
+        </h3>
+        <a href="#" class="promo-two__btn">Обрати ›</a>
+      </div>
+  
+    </div>
+  </section>
+  
+  <section class="newitems">
+    <div class="container">
+      <div class="newitems__top">
+        <h2 class="newitems__title">Новинки</h2>
+        <a href="#" class="newitems__view-all">Переглянути всі</a>
+      </div>
+  
+      <div class="newitems-slider">
+        <button class="newitems-slider__arrow newitems-slider__arrow--prev" type="button">‹</button>
+  
+        <div class="newitems-slider__viewport">
+          
+          <!-- СЛАЙД 1 -->
+          <div class="newitems-slide newitems-slide--active" data-newitems-slide="0">
+            <!-- 4 карточки -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-1.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Neotivo Lift Face 5 мл</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-2.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Мезопрепарат EYE GLOW</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-3.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Анестезуючий гель Frost Line</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-4.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Hyaluronica 30 г</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+          </div>
+  
+          <!-- СЛАЙД 2 -->
+          <div class="newitems-slide" data-newitems-slide="1">
+            <!-- 4 карточки -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-1.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Neotivo Lift Face 5 мл</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-2.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Мезопрепарат EYE GLOW</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-3.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Анестезуючий гель Frost Line</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-4.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Hyaluronica 30 г</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+          </div>
+  
+          <!-- СЛАЙД 3 -->
+          <div class="newitems-slide" data-newitems-slide="2">
+            <!-- 4 карточки -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-1.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Neotivo Lift Face 5 мл</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-2.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Мезопрепарат EYE GLOW</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-3.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Анестезуючий гель Frost Line</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+  
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-4.jpg" alt="" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Hyaluronica 30 г</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn">Купити</button>
+            </article>
+          </div>
+  
+        </div>
+  
+        <button class="newitems-slider__arrow newitems-slider__arrow--next" type="button">›</button>
+      </div>
+  
+      <div class="newitems-slider__dots">
+        <button class="newitems-dot newitems-dot--active" data-newitems-dot="0"></button>
+        <button class="newitems-dot" data-newitems-dot="1"></button>
+        <button class="newitems-dot" data-newitems-dot="2"></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <footer class="site-footer">
+
+    <!-- ===================ФУТЕР=================== -->
+    <section class="footer-instagram">
+        <div class="container footer-instagram__container">
+
+            <div class="footer-instagram__label">
+                Instagram
+            </div>
+
+            <div class="footer-instagram__list">
+              <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+                </a>
+
+                <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+    <div class="container site-footer__top">
+
+        <div class="site-footer__col site-footer__col--logo">
+            <div class="footer-logo">
+                <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+            </div>
+            <p class="site-footer__text">
+                Профессиональная косметика и<br>
+                препараты для эстетической медицины.
+            </p>
+        </div>
+
+        <div class="site-footer__col">
+            <div class="footer-title">Онлайн-магазин</div>
+            <ul class="footer-menu">
+                <li><a href="#">Мезопрепараты</a></li>
+                <li><a href="#">Филлеры</a></li>
+                <li><a href="#">Ботулотоксины</a></li>
+                <li><a href="#">Препараты для волос</a></li>
+                <li><a href="#">Альгинатные маски</a></li>
+                <li><a href="#">Витаминные комплексы</a></li>
+            </ul>
+        </div>
+
+        <div class="site-footer__col">
+            <div class="footer-title">Про компанию</div>
+            <ul class="footer-menu">
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Партнёрам</a></li>
+                <li><a href="#">Бренды</a></li>
+                <li><a href="#">Блог</a></li>
+                <li><a href="#">Реквизиты и оферта</a></li>
+            </ul>
+        </div>
+
+        <div class="site-footer__col site-footer__col--account">
+            <div class="footer-title">Личный кабинет</div>
+            <ul class="footer-menu">
+                <li><a href="#">Вход</a></li>
+                <li><a href="#">Регистрация</a></li>
+                <li><a href="#">Мои заказы</a></li>
+                <li><a href="#">Избранное</a></li>
+                <li><a href="#">Уведомления</a></li>
+            </ul>
+
+            <div class="footer-social">
+                <a href="#" class="footer-social__item">VK</a>
+                <a href="#" class="footer-social__item">IG</a>
+                <a href="#" class="footer-social__item">YT</a>
+            </div>
+
+            <div class="footer-payments">
+              <button class="pay-img-btn">
+                <img src="img/apple-pay.png" alt="">
+            </button>
+            
+            <button class="pay-img-btn">
+              <img src="img/google-pay.png" alt="">
+          </button>
+          
+            </div>
+        </div>
+
+    </div>
+
+    <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+    <div class="site-footer__bottom">
+        <div class="container site-footer__bottom-inner">
+            <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+            <div class="site-footer__copy">
+                © <span class="js-current-year">2025</span> WISTERIA
+            </div>
+        </div>
+    </div>
+</footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>

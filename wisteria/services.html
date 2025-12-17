@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account">
+              <span class="header-icon__glyph" aria-hidden="true">👤</span>
+            </button>
+  
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <main class="page page--services">
+
+    <!-- SECTION 1: cards -->
+    <section class="services-cats">
+      <div class="services-cats__container">
+        <h1 class="services-cats__title">Косметологічні послуги</h1>
+
+        <div class="services-cats__grid">
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-1.jpg" alt="Пілінг для обличчя">
+            </div>
+            <div class="service-tile__label">Пілінг для обличчя</div>
+          </a>
+
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-2.jpg" alt="Чистка обличчя">
+            </div>
+            <div class="service-tile__label">Чистка обличчя</div>
+          </a>
+
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-3.jpg" alt="Ліфтинг">
+            </div>
+            <div class="service-tile__label">Ліфтинг</div>
+          </a>
+
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-4.jpg" alt="Мезотерапія">
+            </div>
+            <div class="service-tile__label">Мезотерапія</div>
+          </a>
+
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-5.jpg" alt="Біоревіталізація">
+            </div>
+            <div class="service-tile__label">Біоревіталізація</div>
+          </a>
+
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-6.jpg" alt="Апаратна косметологія">
+            </div>
+            <div class="service-tile__label">Апаратна косметологія</div>
+          </a>
+
+          <a class="service-tile" href="#">
+            <div class="service-tile__img-wrap">
+              <img class="service-tile__img" src="img/service-7.jpg" alt="Видалення новоутворень">
+            </div>
+            <div class="service-tile__label">Видалення новоутворень</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: price list -->
+    <section class="services-price">
+      <div class="services-price__wrap">
+
+        <!-- LEFT IMAGE (без марджина, в край) -->
+        <div class="services-price__image">
+          <img src="img/price-left.jpg" alt="Інструменти" class="services-price__img">
+        </div>
+
+        <!-- RIGHT TABLE (m-right 80px на десктопе) -->
+        <div class="services-price__panel">
+          <h2 class="services-price__title">Price List</h2>
+
+          <div class="price-table">
+            <div class="price-table__row">
+              <div class="price-table__name"><span class="price-table__name-accent">Чистка обличчя механічна + доглядова маска</div>
+              <div class="price-table__price">700 грн.</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name-">Чистка обличчя механічна + доглядова маска + пілінг</div>
+              <div class="price-table__price">800 грн.</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Комплексна чистка обличчя (механічна + УЗ + пілінг +
+                доглядова маска)</div>
+              <div class="price-table__price">1100 грн.</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Ферментна чистка “Кришталева” CEF LAB + УЗ чистка</div>
+              <div class="price-table__price">1100 грн.</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Процедура “на вихід” Liqued Plasma Smart4Derm</div>
+              <div class="price-table__price">650 грн.</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Моно-догляд “Ліфтинг повік” Anubis</div>
+              <div class="price-table__price">400 грн.</div>
+            </div>
+
+            <div class="price-table__section">Ін’єкційні процедури</div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Біоревіталізація</div>
+              <div class="price-table__price">від 1600 грн</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Мезотерапія обличчя</div>
+              <div class="price-table__price">від 1000 грн</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Мезотерапія шкіри голови</div>
+              <div class="price-table__price">від 1200 грн</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Фракційна (апаратна мезотерапія) Dr.Pen</div>
+              <div class="price-table__price">від 1100 грн</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Місцева анестезія</div>
+              <div class="price-table__price">від 500 грн</div>
+            </div>
+
+            <div class="price-table__row">
+              <div class="price-table__name">Видалення новоутворень (папіломи)</div>
+              <div class="price-table__price">від 50 грн/од</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+<footer class="site-footer">
+
+  <!-- ===================ФУТЕР=================== -->
+  <section class="footer-instagram">
+      <div class="container footer-instagram__container">
+
+          <div class="footer-instagram__label">
+              Instagram
+          </div>
+
+          <div class="footer-instagram__list">
+            <a href="#" class="footer-instagram__item
+              ">
+                  <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+              </a>
+
+              <a href="#" class="footer-instagram__item
+              ">
+                  <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+              </a>
+          </div>
+      </div>
+  </section>
+
+  <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+  <div class="container site-footer__top">
+
+      <div class="site-footer__col site-footer__col--logo">
+          <div class="footer-logo">
+              <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+          </div>
+          <p class="site-footer__text">
+              Профессиональная косметика и<br>
+              препараты для эстетической медицины.
+          </p>
+      </div>
+
+      <div class="site-footer__col">
+          <div class="footer-title">Онлайн-магазин</div>
+          <ul class="footer-menu">
+              <li><a href="#">Мезопрепараты</a></li>
+              <li><a href="#">Филлеры</a></li>
+              <li><a href="#">Ботулотоксины</a></li>
+              <li><a href="#">Препараты для волос</a></li>
+              <li><a href="#">Альгинатные маски</a></li>
+              <li><a href="#">Витаминные комплексы</a></li>
+          </ul>
+      </div>
+
+      <div class="site-footer__col">
+          <div class="footer-title">Про компанию</div>
+          <ul class="footer-menu">
+              <li><a href="#">Контакты</a></li>
+              <li><a href="#">Партнёрам</a></li>
+              <li><a href="#">Бренды</a></li>
+              <li><a href="#">Блог</a></li>
+              <li><a href="#">Реквизиты и оферта</a></li>
+          </ul>
+      </div>
+
+      <div class="site-footer__col site-footer__col--account">
+          <div class="footer-title">Личный кабинет</div>
+          <ul class="footer-menu">
+              <li><a href="#">Вход</a></li>
+              <li><a href="#">Регистрация</a></li>
+              <li><a href="#">Мои заказы</a></li>
+              <li><a href="#">Избранное</a></li>
+              <li><a href="#">Уведомления</a></li>
+          </ul>
+
+          <div class="footer-social">
+              <a href="#" class="footer-social__item">VK</a>
+              <a href="#" class="footer-social__item">IG</a>
+              <a href="#" class="footer-social__item">YT</a>
+          </div>
+
+          <div class="footer-payments">
+            <button class="pay-img-btn">
+              <img src="img/apple-pay.png" alt="">
+          </button>
+          
+          <button class="pay-img-btn">
+            <img src="img/google-pay.png" alt="">
+        </button>
+        
+          </div>
+      </div>
+
+  </div>
+
+  <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+  <div class="site-footer__bottom">
+      <div class="container site-footer__bottom-inner">
+          <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+          <div class="site-footer__copy">
+              © <span class="js-current-year">2025</span> WISTERIA
+          </div>
+      </div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

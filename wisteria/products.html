@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Продукти | Wisteria</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account">
+              <span class="header-icon__glyph" aria-hidden="true">👤</span>
+            </button>
+  
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-products">
+    <div class="container">
+  
+      <h1 class="page-products__title">Продукти</h1>
+  
+      <div class="page-products__layout">
+  
+        <!-- ЛЕВАЯ КОЛОНКА (десктоп) -->
+        <aside class="filters filters--desktop">
+  
+          <!-- ВАШ ВИБІР -->
+          <div class="filters__block filters__block--selected">
+            <div class="filters__block-header">
+              <span class="filters__block-title">Ваш вибір</span>
+              <button class="filters__clear-btn" type="button">Очистити все</button>
+            </div>
+  
+            <div class="filters__selected-item">Beauty BOX ×</div>
+            <div class="filters__selected-item">Тип товару: сироватка ×</div>
+          </div>
+  
+          <!-- ЦІНА -->
+          <div class="filters__block">
+            <div class="filters__block-header">
+              <span class="filters__block-title">Ціна</span>
+            </div>
+  
+            <div class="filters__price-row">
+              <input type="number" id="price-min" class="filters__price-input" value="100" min="0" max="5000">
+              <span class="filters__price-sep">–</span>
+              <input type="number" id="price-max" class="filters__price-input" value="2000" min="0" max="5000">
+            </div>
+  
+            <div class="price-slider" data-price>
+              <span class="price-slider__track"></span>
+              <span class="price-slider__range"></span>
+              <input type="range" id="range-min" min="0" max="5000" value="100" step="10">
+              <input type="range" id="range-max" min="0" max="5000" value="2000" step="10">
+            </div>
+          </div>
+  
+          <!-- БРЕНД -->
+          <div class="filters__block filters-acc is-open">
+            <button class="filters-acc__head" type="button">
+              <span class="filters-acc__title">Бренд</span>
+              <span class="filters-acc__icon" aria-hidden="true"></span>
+            </button>
+  
+            <div class="filters-acc__body">
+              <ul class="filters__list">
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>RENEW</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>ALPHASCIENCE</span>
+                    <span class="filters__count">107</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>GEN IDENTITY</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox" checked>
+                    <span>BEAUTY BOX</span>
+                    <span class="filters__count">107</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>BLOSSOM KIT</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Пробники</span>
+                    <span class="filters__count">107</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Beauty tools</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+          </div>
+  
+          <!-- ТИП ТОВАРУ -->
+          <div class="filters__block filters-acc is-open">
+            <button class="filters-acc__head" type="button">
+              <span class="filters-acc__title">Тип товару</span>
+              <span class="filters-acc__icon" aria-hidden="true"></span>
+            </button>
+  
+            <div class="filters-acc__body">
+              <ul class="filters__list">
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox" checked>
+                    <span>Демакіяж</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Гель для очищення</span>
+                    <span class="filters__count">107</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Пінка для очищення</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Лосьйон / Тонік</span>
+                    <span class="filters__count">107</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Охайна/Нічна маска</span>
+                    <span class="filters__count">125</span>
+                  </label>
+                </li>
+  
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Крем SPF-захист</span>
+                    <span class="filters__count">107</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+          </div>
+  
+          <!-- ТИП ШКІРИ -->
+          <div class="filters__block filters-acc">
+            <button class="filters-acc__head" type="button">
+              <span class="filters-acc__title">Тип шкіри</span>
+              <span class="filters-acc__icon" aria-hidden="true"></span>
+            </button>
+  
+            <div class="filters-acc__body">
+              <ul class="filters__list">
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Нормальна</span>
+                    <span class="filters__count">46</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Суха</span>
+                    <span class="filters__count">31</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Жирна</span>
+                    <span class="filters__count">18</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Комбінована</span>
+                    <span class="filters__count">22</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Чутлива</span>
+                    <span class="filters__count">14</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+          </div>
+  
+          <!-- ПРИЗНАЧЕННЯ -->
+          <div class="filters__block filters-acc">
+            <button class="filters-acc__head" type="button">
+              <span class="filters-acc__title">Призначення</span>
+              <span class="filters-acc__icon" aria-hidden="true"></span>
+            </button>
+  
+            <div class="filters-acc__body">
+              <ul class="filters__list">
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Зволоження</span>
+                    <span class="filters__count">54</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Живлення</span>
+                    <span class="filters__count">27</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Очищення</span>
+                    <span class="filters__count">39</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Антивіковий догляд</span>
+                    <span class="filters__count">16</span>
+                  </label>
+                </li>
+                <li class="filters__item">
+                  <label class="filters__checkbox">
+                    <input type="checkbox">
+                    <span>Від пігментації</span>
+                    <span class="filters__count">9</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+          </div>
+  
+        </aside>
+  
+        <!-- ПРАВАЯ КОЛОНКА -->
+        <section class="products-grid">
+  
+          <!-- МОБИЛЬНАЯ КНОПКА ФИЛЬТРА -->
+          <button class="products-grid__filters-btn" type="button" data-open-filters>
+            <span class="products-grid__filters-icon" aria-hidden="true">☰</span>
+            <span>ФІЛЬТР ТОВАРІВ</span>
+          </button>
+  
+          <!-- сортировка -->
+          <div class="products-grid__top">
+            <span class="products-grid__label">Сортувати по:</span>
+            <button class="products-grid__sort products-grid__sort--active" type="button">поп продажів</button>
+            <button class="products-grid__sort" type="button">рейтинг</button>
+            <button class="products-grid__sort" type="button">новинки</button>
+            <button class="products-grid__sort" type="button">зростанню цін</button>
+            <button class="products-grid__sort" type="button">акційні товари</button>
+          </div>
+  
+          <div class="products-grid__list">
+            <!-- 1 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-1.jpg" alt="Neotivo Lift Face 5 мл" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Neotivo Lift Face 5 мл</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 2 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-2.jpg" alt="Мезопрепарат EYE GLOW" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Мезопрепарат EYE GLOW</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 3 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-3.jpg" alt="Анестезуючий гель Frost Line" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Анестезуючий гель Frost Line</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 4 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-4.jpg" alt="Hyaluronica 30 г" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Hyaluronica 30 г</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 5 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-1.jpg" alt="Neotivo Lift Face 5 мл" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Neotivo Lift Face 5 мл</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 6 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-2.jpg" alt="Мезопрепарат EYE GLOW" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Мезопрепарат EYE GLOW</h3>
+              <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 7 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-3.jpg" alt="Анестезуючий гель Frost Line" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Анестезуючий гель Frost Line</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+  
+            <!-- 8 -->
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img src="img/product-4.jpg" alt="Hyaluronica 30 г" class="product-card__image">
+              </div>
+              <h3 class="product-card__title">Hyaluronica 30 г</h3>
+              <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+              <div class="product-card__stock">Товар в наявності</div>
+              <button class="product-card__btn" type="button">Купити</button>
+            </article>
+          </div>
+  
+          <!-- пагинация -->
+          <div class="products-grid__pagination">
+            <button class="pagination__arrow" type="button">‹</button>
+            <button class="pagination__page pagination__page--active" type="button">1</button>
+            <button class="pagination__page" type="button">2</button>
+            <button class="pagination__page" type="button">3</button>
+            <button class="pagination__page" type="button">4</button>
+            <button class="pagination__page" type="button">5</button>
+            <button class="pagination__arrow" type="button">›</button>
+          </div>
+  
+        </section>
+      </div>
+  
+      <!-- ВНИЗУ, ОТДЕЛЬНОЙ СТРОКОЙ -->
+      <section class="recent-products">
+        <div class="recent-products__top">
+          <h2 class="recent-products__title">Ви нещодавно переглядали</h2>
+          <a href="#" class="recent-products__view-all">Переглянути всі</a>
+        </div>
+  
+        <div class="recent-products__grid">
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img src="img/product-1.jpg" alt="Neotivo Lift Face 5 мл" class="product-card__image">
+            </div>
+            <h3 class="product-card__title">Neotivo Lift Face 5 мл</h3>
+            <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+            <div class="product-card__stock">Товар в наявності</div>
+            <button class="product-card__btn" type="button">Купити</button>
+          </article>
+  
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img src="img/product-2.jpg" alt="Мезопрепарат EYE GLOW" class="product-card__image">
+            </div>
+            <h3 class="product-card__title">Мезопрепарат EYE GLOW</h3>
+            <div class="product-card__price-row"><span class="product-card__price">4 963 грн.</span></div>
+            <div class="product-card__stock">Товар в наявності</div>
+            <button class="product-card__btn" type="button">Купити</button>
+          </article>
+  
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img src="img/product-3.jpg" alt="Анестезуючий гель Frost Line" class="product-card__image">
+            </div>
+            <h3 class="product-card__title">Анестезуючий гель Frost Line</h3>
+            <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+            <div class="product-card__stock">Товар в наявності</div>
+            <button class="product-card__btn" type="button">Купити</button>
+          </article>
+  
+          <article class="product-card">
+            <div class="product-card__image-wrap">
+              <img src="img/product-4.jpg" alt="Hyaluronica 30 г" class="product-card__image">
+            </div>
+            <h3 class="product-card__title">Hyaluronica 30 г</h3>
+            <div class="product-card__price-row"><span class="product-card__price">552 грн.</span></div>
+            <div class="product-card__stock">Товар в наявності</div>
+            <button class="product-card__btn" type="button">Купити</button>
+          </article>
+        </div>
+      </section>
+  
+    </div>
+  
+    <!-- МОБИЛЬНЫЙ DRAWER ФИЛЬТРОВ -->
+    <div class="filters-drawer" data-filters-drawer>
+      <div class="filters-drawer__overlay" data-close-filters></div>
+  
+      <div class="filters-drawer__panel" role="dialog" aria-modal="true" aria-label="Фільтр товарів">
+        <div class="filters-drawer__top">
+          <button class="filters-drawer__back" type="button" data-close-filters>‹</button>
+          <div class="filters-drawer__caption">ФІЛЬТР ТОВАРІВ</div>
+        </div>
+  
+        <!-- сюда кладём те же фильтры (клонируем JS-ом) -->
+        <div class="filters-drawer__body" data-filters-drawer-body></div>
+      </div>
+    </div>
+  </main>
+  
+  
+  <footer>
+    <footer class="site-footer">
+
+      <!-- ===================ФУТЕР=================== -->
+      <section class="footer-instagram">
+          <div class="container footer-instagram__container">
+  
+              <div class="footer-instagram__label">
+                  Instagram
+              </div>
+  
+              <div class="footer-instagram__list">
+                <a href="#" class="footer-instagram__item
+                  ">
+                      <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+                  </a>
+
+                  <a href="#" class="footer-instagram__item
+                  ">
+                      <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+                  </a>
+                  <a href="#" class="footer-instagram__item">
+                      <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+                  </a>
+              </div>
+          </div>
+      </section>
+  
+      <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+      <div class="container site-footer__top">
+  
+          <div class="site-footer__col site-footer__col--logo">
+              <div class="footer-logo">
+                  <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+              </div>
+              <p class="site-footer__text">
+                  Профессиональная косметика и<br>
+                  препараты для эстетической медицины.
+              </p>
+          </div>
+  
+          <div class="site-footer__col">
+              <div class="footer-title">Онлайн-магазин</div>
+              <ul class="footer-menu">
+                  <li><a href="#">Мезопрепараты</a></li>
+                  <li><a href="#">Филлеры</a></li>
+                  <li><a href="#">Ботулотоксины</a></li>
+                  <li><a href="#">Препараты для волос</a></li>
+                  <li><a href="#">Альгинатные маски</a></li>
+                  <li><a href="#">Витаминные комплексы</a></li>
+              </ul>
+          </div>
+  
+          <div class="site-footer__col">
+              <div class="footer-title">Про компанию</div>
+              <ul class="footer-menu">
+                  <li><a href="#">Контакты</a></li>
+                  <li><a href="#">Партнёрам</a></li>
+                  <li><a href="#">Бренды</a></li>
+                  <li><a href="#">Блог</a></li>
+                  <li><a href="#">Реквизиты и оферта</a></li>
+              </ul>
+          </div>
+  
+          <div class="site-footer__col site-footer__col--account">
+              <div class="footer-title">Личный кабинет</div>
+              <ul class="footer-menu">
+                  <li><a href="#">Вход</a></li>
+                  <li><a href="#">Регистрация</a></li>
+                  <li><a href="#">Мои заказы</a></li>
+                  <li><a href="#">Избранное</a></li>
+                  <li><a href="#">Уведомления</a></li>
+              </ul>
+  
+              <div class="footer-social">
+                  <a href="#" class="footer-social__item">VK</a>
+                  <a href="#" class="footer-social__item">IG</a>
+                  <a href="#" class="footer-social__item">YT</a>
+              </div>
+  
+              <div class="footer-payments">
+                <button class="pay-img-btn">
+                  <img src="img/apple-pay.png" alt="">
+              </button>
+              
+              <button class="pay-img-btn">
+                <img src="img/google-pay.png" alt="">
+            </button>
+            
+              </div>
+          </div>
+  
+      </div>
+  
+      <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+      <div class="site-footer__bottom">
+          <div class="container site-footer__bottom-inner">
+              <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+              <div class="site-footer__copy">
+                  © <span class="js-current-year">2025</span> WISTERIA
+              </div>
+          </div>
+      </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+  
+<script>
+  (() => {
+    // ===== УТИЛИТЫ =====
+    function setAccHeight(acc, open){
+      const body = acc.querySelector('.filters-acc__body');
+      if (!body) return;
+  
+      if (open){
+        // ставим реальную высоту, чтобы было плавно
+        body.style.maxHeight = body.scrollHeight + 'px';
+        acc.classList.add('is-open');
+      } else {
+        body.style.maxHeight = body.scrollHeight + 'px';
+        // принудительно "кадр" перед закрытием
+        requestAnimationFrame(() => {
+          body.style.maxHeight = '0px';
+          acc.classList.remove('is-open');
+        });
+      }
+    }
+  
+    function initAccordions(root){
+      const accs = root.querySelectorAll('.filters-acc');
+  
+      accs.forEach(acc => {
+        const body = acc.querySelector('.filters-acc__body');
+        if (!body) return;
+  
+        // При загрузке выставляем правильную высоту для открытых
+        if (acc.classList.contains('is-open')){
+          body.style.maxHeight = body.scrollHeight + 'px';
+          body.style.opacity = '1';
+        } else {
+          body.style.maxHeight = '0px';
+        }
+      });
+    }
+  
+    // ===== PRICE SLIDER (внутри конкретного root) =====
+    function initPriceSlider(root){
+      const minInput = root.querySelector('#price-min');
+      const maxInput = root.querySelector('#price-max');
+      const rangeMin = root.querySelector('#range-min');
+      const rangeMax = root.querySelector('#range-max');
+      const slider = root.querySelector('[data-price]');
+      const rangeBar = slider ? slider.querySelector('.price-slider__range') : null;
+  
+      if (!minInput || !maxInput || !rangeMin || !rangeMax || !slider || !rangeBar) return;
+  
+      const MIN = Number(rangeMin.min || 0);
+      const MAX = Number(rangeMin.max || 5000);
+      const GAP = 50;
+  
+      function clamp(n, a, b){ return Math.max(a, Math.min(b, n)); }
+  
+      function paintRange(){
+        const a = Number(rangeMin.value);
+        const b = Number(rangeMax.value);
+        const left = (a - MIN) / (MAX - MIN) * 100;
+        const right = 100 - ((b - MIN) / (MAX - MIN) * 100);
+        rangeBar.style.left = left + '%';
+        rangeBar.style.right = right + '%';
+      }
+  
+      function syncFromRanges(e){
+        let a = Number(rangeMin.value);
+        let b = Number(rangeMax.value);
+  
+        if (b - a < GAP){
+          if (e && e.target === rangeMin) a = b - GAP;
+          else b = a + GAP;
+        }
+  
+        a = clamp(a, MIN, MAX);
+        b = clamp(b, MIN, MAX);
+  
+        rangeMin.value = a;
+        rangeMax.value = b;
+  
+        minInput.value = a;
+        maxInput.value = b;
+  
+        paintRange();
+      }
+  
+      function syncFromInputs(){
+        let a = Number(minInput.value);
+        let b = Number(maxInput.value);
+  
+        if (Number.isNaN(a)) a = MIN;
+        if (Number.isNaN(b)) b = MAX;
+  
+        a = clamp(a, MIN, MAX);
+        b = clamp(b, MIN, MAX);
+  
+        if (b - a < GAP) b = clamp(a + GAP, MIN, MAX);
+  
+        rangeMin.value = a;
+        rangeMax.value = b;
+  
+        minInput.value = a;
+        maxInput.value = b;
+  
+        paintRange();
+      }
+  
+      // снимаем старые обработчики (на всякий)
+      rangeMin.oninput = null;
+      rangeMax.oninput = null;
+      minInput.oninput = null;
+      maxInput.oninput = null;
+  
+      rangeMin.addEventListener('input', syncFromRanges);
+      rangeMax.addEventListener('input', syncFromRanges);
+      minInput.addEventListener('input', syncFromInputs);
+      maxInput.addEventListener('input', syncFromInputs);
+  
+      paintRange();
+    }
+  
+    // ===== ИНИЦИАЛИЗАЦИЯ ДЕСКТОП-ФИЛЬТРОВ =====
+    const desktopFilters = document.querySelector('.filters--desktop');
+    if (desktopFilters){
+      initAccordions(desktopFilters);
+      initPriceSlider(desktopFilters);
+    }
+  
+    // ===== ПЛАВНЫЕ АККОРДЕОНЫ ПО КЛИКУ (делегирование) =====
+    document.addEventListener('click', (e) => {
+      const head = e.target.closest('.filters-acc__head');
+      if (!head) return;
+  
+      const acc = head.closest('.filters-acc');
+      if (!acc) return;
+  
+      const isOpen = acc.classList.contains('is-open');
+      setAccHeight(acc, !isOpen);
+    });
+  
+    // ===== DRAWER: ОТКРЫТИЕ/ЗАКРЫТИЕ + ПЕРЕНОС ФИЛЬТРОВ =====
+    const openBtn = document.querySelector('[data-open-filters]');
+    const drawer = document.querySelector('[data-filters-drawer]');
+    const drawerBody = document.querySelector('[data-filters-drawer-body]');
+    const closeTargets = document.querySelectorAll('[data-close-filters]');
+  
+    // место, куда вернём фильтры обратно
+    const layout = document.querySelector('.page-products__layout');
+  
+    // заглушка-плейсхолдер, чтобы сетка не прыгала
+    const placeholder = document.createElement('div');
+    placeholder.className = 'filters-placeholder';
+  
+    function openDrawer(){
+      if (!drawer || !drawerBody || !desktopFilters || !layout) return;
+  
+      // если фильтры уже в drawer, просто открой
+      if (!drawerBody.contains(desktopFilters)){
+        // вставляем плейсхолдер на место фильтров
+        layout.insertBefore(placeholder, layout.firstElementChild);
+        // переносим фильтры внутрь drawer
+        drawerBody.appendChild(desktopFilters);
+        desktopFilters.style.display = 'flex'; // показать в drawer даже если скрыто media-query
+      }
+  
+      drawer.classList.add('is-open');
+      document.documentElement.style.overflow = 'hidden';
+  
+      // после переноса обновим высоты аккордеонов + слайдер (на всякий)
+      initAccordions(desktopFilters);
+      initPriceSlider(desktopFilters);
+    }
+  
+    function closeDrawer(){
+      if (!drawer || !drawerBody || !desktopFilters || !layout) return;
+  
+      drawer.classList.remove('is-open');
+      document.documentElement.style.overflow = '';
+  
+      // вернуть фильтры назад
+      if (placeholder.parentNode){
+        layout.insertBefore(desktopFilters, placeholder);
+        placeholder.remove();
+      }
+  
+      // на десктопе пусть снова управляется медиазапросом
+      desktopFilters.style.display = '';
+    }
+  
+    if (openBtn) openBtn.addEventListener('click', openDrawer);
+    closeTargets.forEach(el => el.addEventListener('click', closeDrawer));
+  
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeDrawer();
+    });
+  
+    // ===== РЕСАЙЗ: если вышли из мобилки в десктоп, закроем drawer и вернём всё назад =====
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 768 && drawer && drawer.classList.contains('is-open')){
+        closeDrawer();
+      }
+      if (desktopFilters){
+        // пересчёт max-height у открытых аккордеонов
+        desktopFilters.querySelectorAll('.filters-acc.is-open .filters-acc__body').forEach(body => {
+          body.style.maxHeight = body.scrollHeight + 'px';
+        });
+      }
+    });
+  })();
+  </script>
+  

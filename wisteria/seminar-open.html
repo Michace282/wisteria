@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Seminars</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account">
+              <span class="header-icon__glyph" aria-hidden="true">👤</span>
+            </button>
+  
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <main class="page page--seminar-open">
+    <section class="seminar-open">
+      <div class="seminar-open__container">
+
+        <!-- TOP GALLERY -->
+        <div class="seminar-open__gallery">
+          <img class="seminar-open__photo" src="img/seminar-open-1.jpg" alt="Фото семінару 1">
+          <img class="seminar-open__photo" src="img/seminar-open-2.jpg" alt="Фото семінару 2">
+          <img class="seminar-open__photo" src="img/seminar-open-3.jpg" alt="Фото семінару 3">
+        </div>
+
+        <!-- TITLE -->
+        <h1 class="seminar-open__title">Секрети антивікових процедур</h1>
+
+        <!-- INFO ROW -->
+        <div class="seminar-open__info">
+          <div class="seminar-open__info-left">
+            <div class="seminar-open__info-item">📅 12 листопада 2025</div>
+            <div class="seminar-open__info-item">🕘 9:00 - 16:00</div>
+            <div class="seminar-open__info-item">📍 м. Київ, вул. Соборна, 45</div>
+          </div>
+
+          <div class="seminar-open__price">
+            <span class="seminar-open__price-icon">💰</span>
+            <span class="seminar-open__price-text">2500 грн. до 5.11. після 3200 грн.</span>
+          </div>
+        </div>
+
+        <!-- CONTENT 2 COLUMNS -->
+        <div class="seminar-open__content">
+
+          <!-- LEFT: PROGRAM -->
+          <div class="seminar-program">
+            <h2 class="seminar-program__title">ПРОГРАМА СЕМІНАРУ:</h2>
+
+            <div class="seminar-program__block">
+              <div class="seminar-program__time">9:00 - 12:30</div>
+              <div class="seminar-program__label">Теоретична частина</div>
+              <ul class="seminar-program__list">
+                <li>Біологічні процеси старіння шкіри: як змінюється структура дерми з віком;</li>
+                <li>Активні компоненти антивікових програм: ретинол, пептиди, гіалуронова кислота;</li>
+                <li>Секрети поєднання апаратних процедур: як досягти пролонгованого ефекту;</li>
+                <li>Підбір індивідуальної антивікової програми для різних типів шкіри;</li>
+                <li>Помилки у домашньому догляді: що руйнує результати і як цього уникнути.</li>
+              </ul>
+            </div>
+
+            <div class="seminar-program__bar">
+              <div class="seminar-program__bar-time">12:30 - 13:30</div>
+              <div class="seminar-program__bar-text">Перерва. Кава брейк</div>
+            </div>
+
+            <div class="seminar-program__bar">
+              <div class="seminar-program__bar-time">13:30 - 16:00</div>
+              <div class="seminar-program__bar-text">Практична частина</div>
+            </div>
+
+            <div class="seminar-program__bar">
+              <div class="seminar-program__bar-time">16:00 - 18:00</div>
+              <div class="seminar-program__bar-text">Вечірній блок</div>
+            </div>
+
+            <div class="seminar-program__block">
+              <ul class="seminar-program__list">
+                <li>Психологія роботи з клієнтами 35+;</li>
+                <li>Як правильно презентувати антивікові послуги;</li>
+                <li>Комерційні поради: створення власного авторського курсу процедур;</li>
+              </ul>
+            </div>
+
+            <div class="seminar-program__bar">
+              <div class="seminar-program__bar-time">18:00 - 18:30</div>
+              <div class="seminar-program__bar-text">Вручення сертифікатів та фотозвіт</div>
+            </div>
+
+            <p class="seminar-program__note">
+              Легка музика, шампанське, спільні фото та неформальне спілкування 💜
+            </p>
+          </div>
+
+          <!-- RIGHT: SPEAKER -->
+          <aside class="seminar-speaker">
+            <div class="seminar-speaker__photo-wrap">
+              <img class="seminar-speaker__photo" src="img/seminar-1.png" alt="Олена Ковальчук">
+            </div>
+
+            <div class="seminar-speaker__name">Олена Ковальчук</div>
+            <div class="seminar-speaker__role">Лікар-косметолог з 10-річним досвідом</div>
+
+            <button class="seminar-speaker__btn seminar-speaker__btn--primary" type="button">
+              Зареєструватися
+            </button>
+            <button class="seminar-speaker__btn seminar-speaker__btn--secondary" type="button">
+              Перейти до оплати
+            </button>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+
+    <!-- ===================ФУТЕР=================== -->
+    <section class="footer-instagram">
+        <div class="container footer-instagram__container">
+
+            <div class="footer-instagram__label">
+                Instagram
+            </div>
+
+            <div class="footer-instagram__list">
+              <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+                </a>
+
+                <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+    <div class="container site-footer__top">
+
+        <div class="site-footer__col site-footer__col--logo">
+            <div class="footer-logo">
+                <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+            </div>
+            <p class="site-footer__text">
+                Профессиональная косметика и<br>
+                препараты для эстетической медицины.
+            </p>
+        </div>
+
+        <div class="site-footer__col">
+            <div class="footer-title">Онлайн-магазин</div>
+            <ul class="footer-menu">
+                <li><a href="#">Мезопрепараты</a></li>
+                <li><a href="#">Филлеры</a></li>
+                <li><a href="#">Ботулотоксины</a></li>
+                <li><a href="#">Препараты для волос</a></li>
+                <li><a href="#">Альгинатные маски</a></li>
+                <li><a href="#">Витаминные комплексы</a></li>
+            </ul>
+        </div>
+
+        <div class="site-footer__col">
+            <div class="footer-title">Про компанию</div>
+            <ul class="footer-menu">
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Партнёрам</a></li>
+                <li><a href="#">Бренды</a></li>
+                <li><a href="#">Блог</a></li>
+                <li><a href="#">Реквизиты и оферта</a></li>
+            </ul>
+        </div>
+
+        <div class="site-footer__col site-footer__col--account">
+            <div class="footer-title">Личный кабинет</div>
+            <ul class="footer-menu">
+                <li><a href="#">Вход</a></li>
+                <li><a href="#">Регистрация</a></li>
+                <li><a href="#">Мои заказы</a></li>
+                <li><a href="#">Избранное</a></li>
+                <li><a href="#">Уведомления</a></li>
+            </ul>
+
+            <div class="footer-social">
+                <a href="#" class="footer-social__item">VK</a>
+                <a href="#" class="footer-social__item">IG</a>
+                <a href="#" class="footer-social__item">YT</a>
+            </div>
+
+            <div class="footer-payments">
+              <button class="pay-img-btn">
+                <img src="img/apple-pay.png" alt="">
+            </button>
+            
+            <button class="pay-img-btn">
+              <img src="img/google-pay.png" alt="">
+          </button>
+          
+            </div>
+        </div>
+
+    </div>
+
+    <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+    <div class="site-footer__bottom">
+        <div class="container site-footer__bottom-inner">
+            <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+            <div class="site-footer__copy">
+                © <span class="js-current-year">2025</span> WISTERIA
+            </div>
+        </div>
+    </div>
+  </footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account">
+              <span class="header-icon__glyph" aria-hidden="true">👤</span>
+            </button>
+  
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <main class="cart-page">
+    <div class="container cart-container">
+      <div class="cart-title-row">
+        <h1 class="cart-title">Корзина</h1>
+        <span class="cart-title__badge" aria-hidden="true" data-cart-badge></span>
+      </div>
+
+      <section class="cart-layout">
+        <div class="cart-left">
+          <div class="cart-head">
+            <div class="cart-head__col cart-head__col--product">Товар</div>
+            <div class="cart-head__col cart-head__col--qty">Кількість</div>
+            <div class="cart-head__col cart-head__col--price">Ціна</div>
+            <div class="cart-head__col cart-head__col--actions"></div>
+          </div>
+
+          <div class="cart-list" id="cartList">
+            <!-- ITEM 1 -->
+            <article class="cart-item" data-id="1" data-price="552">
+              <div class="cart-item__product">
+                <img class="cart-item__img" src="img/product-1.jpg" alt="Антицелюлітний гель Frost Line 30 г" />
+                <div class="cart-item__meta">
+                  <h3 class="cart-item__name">Антицелюлітний гель Frost Line</h3>
+                  <p class="cart-item__sub">без гліколіду 30 г</p>
+                  <p class="cart-item__stock">Товар в наявності!</p>
+                </div>
+              </div>
+
+              <div class="cart-item__qty">
+                <div class="qty" data-qty>
+                  <button class="qty__btn" type="button" data-minus aria-label="Зменшити кількість">−</button>
+                  <input class="qty__input" type="number" min="1" value="1" inputmode="numeric" aria-label="Кількість" />
+                  <button class="qty__btn" type="button" data-plus aria-label="Збільшити кількість">+</button>
+                </div>
+              </div>
+
+              <div class="cart-item__price">
+                <span class="cart-item__price-val" data-line-price>552 грн.</span>
+              </div>
+
+              <div class="cart-item__actions">
+                <button class="icon-btn icon-btn--heart" type="button" data-fav aria-label="Додати в улюблене">♡</button>
+                <button class="icon-btn icon-btn--trash" type="button" data-remove aria-label="Видалити товар">🗑</button>
+              </div>
+            </article>
+
+            <!-- ITEM 2 -->
+            <article class="cart-item" data-id="2" data-price="1200">
+              <div class="cart-item__product">
+                <img class="cart-item__img" src="img/product-2.jpg" alt="Антицелюлітний гель Frost Line 30 г" />
+                <div class="cart-item__meta">
+                  <h3 class="cart-item__name">Антицелюлітний гель Frost Line</h3>
+                  <p class="cart-item__sub">без гліколіду 30 г</p>
+                  <p class="cart-item__stock">Товар в наявності!</p>
+                </div>
+              </div>
+
+              <div class="cart-item__qty">
+                <div class="qty" data-qty>
+                  <button class="qty__btn" type="button" data-minus aria-label="Зменшити кількість">−</button>
+                  <input class="qty__input" type="number" min="1" value="1" inputmode="numeric" aria-label="Кількість" />
+                  <button class="qty__btn" type="button" data-plus aria-label="Збільшити кількість">+</button>
+                </div>
+              </div>
+
+              <div class="cart-item__price">
+                <span class="cart-item__price-val" data-line-price>1 200 грн.</span>
+              </div>
+
+              <div class="cart-item__actions">
+                <button class="icon-btn icon-btn--heart" type="button" data-fav aria-label="Додати в улюблене">♡</button>
+                <button class="icon-btn icon-btn--trash" type="button" data-remove aria-label="Видалити товар">🗑</button>
+              </div>
+            </article>
+
+            <!-- ITEM 3 -->
+            <article class="cart-item" data-id="3" data-price="552">
+              <div class="cart-item__product">
+                <img class="cart-item__img" src="img/product-1.jpg" alt="Антицелюлітний гель Frost Line 30 г" />
+                <div class="cart-item__meta">
+                  <h3 class="cart-item__name">Антицелюлітний гель Frost Line</h3>
+                  <p class="cart-item__sub">без гліколіду 30 г</p>
+                  <p class="cart-item__stock">Товар в наявності!</p>
+                </div>
+              </div>
+
+              <div class="cart-item__qty">
+                <div class="qty" data-qty>
+                  <button class="qty__btn" type="button" data-minus aria-label="Зменшити кількість">−</button>
+                  <input class="qty__input" type="number" min="1" value="1" inputmode="numeric" aria-label="Кількість" />
+                  <button class="qty__btn" type="button" data-plus aria-label="Збільшити кількість">+</button>
+                </div>
+              </div>
+
+              <div class="cart-item__price">
+                <span class="cart-item__price-val" data-line-price>552 грн.</span>
+              </div>
+
+              <div class="cart-item__actions">
+                <button class="icon-btn icon-btn--heart" type="button" data-fav aria-label="Додати в улюблене">♡</button>
+                <button class="icon-btn icon-btn--trash" type="button" data-remove aria-label="Видалити товар">🗑</button>
+              </div>
+            </article>
+          </div>
+
+          <a class="cart-continue" href="products.html">ПРОДОВЖИТИ ПОКУПКИ</a>
+        </div>
+
+        <aside class="cart-right">
+          <div class="cart-summary">
+            <h2 class="cart-summary__title">
+              В корзині <span data-items-count>3</span> товари:
+            </h2>
+
+            <div class="cart-summary__rows">
+              <div class="sum-row">
+                <span class="sum-row__label">Товари:</span>
+                <span class="sum-row__value" data-sum-products>2 304 грн.</span>
+              </div>
+              <div class="sum-row">
+                <span class="sum-row__label">Знижка на товари:</span>
+                <span class="sum-row__value sum-row__value--zero" data-sum-discount>0 грн.</span>
+              </div>
+              <div class="sum-row">
+                <span class="sum-row__label">Доставка:</span>
+                <span class="sum-row__value sum-row__value--zero" data-sum-shipping>0 грн.</span>
+              </div>
+              <div class="sum-row sum-row--total">
+                <span class="sum-row__label">Всього:</span>
+                <span class="sum-row__value" data-sum-total>2 304 грн.</span>
+              </div>
+            </div>
+
+            <button class="cart-summary__btn" type="button">ОФОРМИТИ ЗАМОВЛЕННЯ</button>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+
+  <footer class="site-footer">
+
+    <!-- ===================ФУТЕР=================== -->
+    <section class="footer-instagram">
+        <div class="container footer-instagram__container">
+  
+            <div class="footer-instagram__label">
+                Instagram
+            </div>
+  
+            <div class="footer-instagram__list">
+              <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+                </a>
+  
+                <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+                </a>
+            </div>
+        </div>
+    </section>
+  
+    <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+    <div class="container site-footer__top">
+  
+        <div class="site-footer__col site-footer__col--logo">
+            <div class="footer-logo">
+                <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+            </div>
+            <p class="site-footer__text">
+                Профессиональная косметика и<br>
+                препараты для эстетической медицины.
+            </p>
+        </div>
+  
+        <div class="site-footer__col">
+            <div class="footer-title">Онлайн-магазин</div>
+            <ul class="footer-menu">
+                <li><a href="#">Мезопрепараты</a></li>
+                <li><a href="#">Филлеры</a></li>
+                <li><a href="#">Ботулотоксины</a></li>
+                <li><a href="#">Препараты для волос</a></li>
+                <li><a href="#">Альгинатные маски</a></li>
+                <li><a href="#">Витаминные комплексы</a></li>
+            </ul>
+        </div>
+  
+        <div class="site-footer__col">
+            <div class="footer-title">Про компанию</div>
+            <ul class="footer-menu">
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Партнёрам</a></li>
+                <li><a href="#">Бренды</a></li>
+                <li><a href="#">Блог</a></li>
+                <li><a href="#">Реквизиты и оферта</a></li>
+            </ul>
+        </div>
+  
+        <div class="site-footer__col site-footer__col--account">
+            <div class="footer-title">Личный кабинет</div>
+            <ul class="footer-menu">
+                <li><a href="#">Вход</a></li>
+                <li><a href="#">Регистрация</a></li>
+                <li><a href="#">Мои заказы</a></li>
+                <li><a href="#">Избранное</a></li>
+                <li><a href="#">Уведомления</a></li>
+            </ul>
+  
+            <div class="footer-social">
+                <a href="#" class="footer-social__item">VK</a>
+                <a href="#" class="footer-social__item">IG</a>
+                <a href="#" class="footer-social__item">YT</a>
+            </div>
+  
+            <div class="footer-payments">
+              <button class="pay-img-btn">
+                <img src="img/apple-pay.png" alt="">
+            </button>
+            
+            <button class="pay-img-btn">
+              <img src="img/google-pay.png" alt="">
+          </button>
+          
+            </div>
+        </div>
+  
+    </div>
+  
+    <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+    <div class="site-footer__bottom">
+        <div class="container site-footer__bottom-inner">
+            <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+            <div class="site-footer__copy">
+                © <span class="js-current-year">2025</span> WISTERIA
+            </div>
+        </div>
+    </div>
+  </footer>
+  
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  
+<!-- AUTH MODAL -->
+<div class="auth-modal" id="authModal" aria-hidden="true">
+  <div class="auth-modal__overlay" data-auth-close></div>
+
+  <div class="auth-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <button class="auth-modal__close" type="button" aria-label="Закрити" data-auth-close>
+      ×
+    </button>
+
+    <div class="auth-modal__tabs" role="tablist" aria-label="Авторизація">
+      <button class="auth-modal__tab" type="button" role="tab" aria-selected="false" data-auth-tab="login">
+        Вхід
+      </button>
+      <button class="auth-modal__tab auth-modal__tab--active" type="button" role="tab" aria-selected="true" data-auth-tab="register">
+        Реєстрація
+      </button>
+    </div>
+
+    <h2 class="auth-modal__title" id="authModalTitle">Реєстрація</h2>
+    <div class="auth-modal__subtitle">Косметолог</div>
+
+    <!-- REGISTER -->
+    <form class="auth-form auth-form--active" id="authRegisterForm" data-auth-panel="register" autocomplete="on">
+      <label class="auth-field">
+        <input class="auth-field__input" type="text" name="name" placeholder="Ім’я" required>
+      </label>
+
+      <label class="auth-field">
+        <input class="auth-field__input" type="tel" name="phone" placeholder="Номер телефону" required>
+      </label>
+
+      <label class="auth-field">
+        <input class="auth-field__input" type="password" name="password" placeholder="Пароль" minlength="6" required>
+      </label>
+
+      <label class="auth-field">
+        <input class="auth-field__input" type="password" name="password_repeat" placeholder="Пароль повторити" minlength="6" required>
+      </label>
+
+      <div class="auth-form__hint">Додати сертифікат про освіту в косметології</div>
+
+      <label class="auth-upload">
+        <input class="auth-upload__input" type="file" name="certificate" accept=".pdf,.jpg,.jpeg,.png">
+        <span class="auth-upload__box">
+          Перетягніть сюди сертифікат<br>
+          або додайте файл
+        </span>
+      </label>
+
+      <button class="auth-form__submit" type="submit">Зареєструватися</button>
+
+      <div class="auth-form__bottom">
+        <button class="auth-form__link" type="button" data-auth-switch="login">Уже є аккаунт?</button>
+        <span class="auth-form__divider">|</span>
+        <a class="auth-form__link" href="#" onclick="return false;">Забули пароль?</a>
+      </div>
+    </form>
+
+    <!-- LOGIN -->
+    <form class="auth-form" id="authLoginForm" data-auth-panel="login" autocomplete="on">
+      <label class="auth-field">
+        <input class="auth-field__input" type="tel" name="phone" placeholder="Номер телефону" required>
+      </label>
+
+      <label class="auth-field">
+        <input class="auth-field__input" type="password" name="password" placeholder="Пароль" minlength="6" required>
+      </label>
+
+      <button class="auth-form__submit" type="submit">Увійти</button>
+
+      <div class="auth-form__bottom">
+        <button class="auth-form__link" type="button" data-auth-switch="register">Немає аккаунту?</button>
+        <span class="auth-form__divider">|</span>
+        <a class="auth-form__link" href="#" onclick="return false;">Забули пароль?</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

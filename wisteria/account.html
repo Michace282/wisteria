@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Особистий кабінет</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account" data-open-auth="login">
+              <span class="header-icon__glyph">👤</span>
+            </button>
+            
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="account-page">
+    <div class="container account-container">
+      <h1 class="account-title">Особистий кабінет</h1>
+
+      <!-- MOBILE dropdown trigger (видно только на <=768px) -->
+      <button class="account-mobile-trigger" type="button" data-account-menu-open aria-label="Відкрити меню">
+        <span class="account-mobile-trigger__left">
+          <span class="account-mobile-trigger__icon" aria-hidden="true">
+            <!-- icon: document -->
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 2.6H11.2L14 5.4V15.4C14 16.3 13.3 17 12.4 17H5.6C4.7 17 4 16.3 4 15.4V3.6C4 2.7 4.7 2 5.6 2H5Z" stroke="currentColor" stroke-width="1.4" />
+              <path d="M6.4 7H11.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M6.4 10H11.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M6.4 13H10.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="account-mobile-trigger__text">Дані професіонала</span>
+        </span>
+
+        <span class="account-mobile-trigger__chev" aria-hidden="true">
+          <!-- chevron down -->
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7L9 12L14 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </button>
+
+      <section class="account-layout">
+        <!-- LEFT MENU (десктоп) -->
+        <aside class="account-nav">
+          <div class="account-nav__card">
+            <a class="account-nav__item account-nav__item--active" href="account.html">
+              <span class="account-nav__ico" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5 2.6H11.2L14 5.4V15.4C14 16.3 13.3 17 12.4 17H5.6C4.7 17 4 16.3 4 15.4V3.6C4 2.7 4.7 2 5.6 2H5Z" stroke="currentColor" stroke-width="1.4" />
+                  <path d="M6.4 7H11.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  <path d="M6.4 10H11.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </span>
+              Дані професіонала
+            </a>
+
+            <a class="account-nav__item" href="#" data-acc-nav="wishlist">
+              <span class="account-nav__ico" aria-hidden="true">♡</span>
+              Список бажань
+            </a>
+
+            <a class="account-nav__item" href="#" data-acc-nav="orders">
+              <span class="account-nav__ico" aria-hidden="true">👜</span>
+              Історія замовлень
+            </a>
+            
+
+            <a class="account-nav__item" href="#" data-acc-nav="address">
+              <span class="account-nav__ico" aria-hidden="true">📍</span>
+              Адреса доставки
+            </a>
+
+            <a class="account-nav__item" href="#">
+              <span class="account-nav__ico" aria-hidden="true">⟵</span>
+              Вихід
+            </a>
+          </div>
+        </aside>
+
+        <!-- RIGHT CONTENT -->
+        <div class="account-content">
+          <section class="acc-tab is-active" data-acc-tab="profile">
+            <h3 class="account-section-title">Особисті дані</h3>
+        
+            <form class="account-form" action="#" method="post">
+              <div class="account-grid">
+                <label class="acc-field">
+                  <span class="sr-only">ім'я</span>
+                  <input class="acc-input" type="text" name="firstName" placeholder="ім'я" />
+                </label>
+        
+                <label class="acc-field">
+                  <span class="sr-only">Прізвище</span>
+                  <input class="acc-input" type="text" name="lastName" placeholder="Прізвище" />
+                </label>
+        
+                <label class="acc-field">
+                  <span class="sr-only">E-mail / логін</span>
+                  <input class="acc-input" type="email" name="email" placeholder="E-mail / логін" />
+                </label>
+        
+                <label class="acc-field">
+                  <span class="sr-only">Телефон</span>
+                  <input class="acc-input" type="tel" name="phone" placeholder="Телефон" inputmode="tel" />
+                </label>
+              </div>
+        
+              <div class="account-password-row">
+                <h3 class="account-section-title account-section-title--password">Пароль</h3>
+        
+                <button class="acc-edit-pass" type="button" aria-label="Змінити пароль" data-pass-open>
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.8 4.6L17.4 9.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M6 16.2L4.6 17.6L4.8 15.6L14.9 5.5C15.5 4.9 16.4 4.9 17 5.5L17.1 5.6C17.7 6.2 17.7 7.1 17.1 7.7L7 17.8L6 16.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+        
+              <div class="account-divider"></div>
+        
+              <div class="acc-pass-inline" data-pass-inline hidden>
+                <label class="acc-field">
+                  <span class="sr-only">Старий пароль</span>
+                  <input class="acc-input" type="password" name="old_password" placeholder="Старий пароль" minlength="6" />
+                </label>
+        
+                <label class="acc-field">
+                  <span class="sr-only">Новий пароль</span>
+                  <input class="acc-input" type="password" name="new_password" placeholder="Новий пароль" minlength="6" />
+                </label>
+        
+                <label class="acc-field">
+                  <span class="sr-only">Підтвердження пароля</span>
+                  <input class="acc-input" type="password" name="new_password_confirm" placeholder="Підтвердження пароля" minlength="6" />
+                </label>
+        
+                <p class="acc-pass-hint-inline">Пароль має бути не менше 6 символів</p>
+              </div>
+        
+              <button class="acc-save" type="submit">Зберегти</button>
+            </form>
+          </section>
+        
+          <section class="acc-tab" data-acc-tab="wishlist">
+            <div class="acc-wish-head">
+              <h3 class="acc-wish-title">Список бажань</h3>
+            </div>
+        
+            <div class="acc-wish-grid">
+              <article class="acc-wish-card">
+                <button class="acc-wish-like" type="button" aria-label="Видалити з бажань">♡</button>
+        
+                <div class="acc-wish-imgwrap">
+                  <img src="img/product-1.jpg" alt="Neotivo Lift Face 5 мл" class="acc-wish-img">
+                </div>
+        
+                <h3 class="acc-wish-name">Neotivo Lift Face 5&nbsp;мл</h3>
+        
+                <div class="acc-wish-price-row">
+                  <span class="acc-wish-price">4 963 грн.</span>
+                </div>
+        
+                <div class="acc-wish-stock">Товар в наявності</div>
+        
+                <div class="acc-wish-actions">
+                  <button class="acc-wish-cart" type="button" aria-label="Додати в корзину">🛍</button>
+                  <button class="acc-wish-buy" type="button">Купити</button>
+                </div>
+              </article>
+        
+              <article class="acc-wish-card">
+                <span class="acc-wish-badge">New</span>
+                <button class="acc-wish-like" type="button" aria-label="Видалити з бажань">♡</button>
+        
+                <div class="acc-wish-imgwrap">
+                  <img src="img/product-2.jpg" alt="Мезопрепарат EYE GLOW Neotivo 5×5 мл" class="acc-wish-img">
+                </div>
+        
+                <h3 class="acc-wish-name">Мезопрепарат EYE GLOW Neotivo 5×5 мл</h3>
+        
+                <div class="acc-wish-price-row">
+                  <span class="acc-wish-price">4 963 грн.</span>
+                </div>
+        
+                <div class="acc-wish-stock">Товар в наявності</div>
+        
+                <div class="acc-wish-actions">
+                  <button class="acc-wish-cart" type="button" aria-label="Додати в корзину">🛍</button>
+                  <button class="acc-wish-buy" type="button">Купити</button>
+                </div>
+              </article>
+        
+              <article class="acc-wish-card">
+                <span class="acc-wish-badge">New</span>
+                <button class="acc-wish-like" type="button" aria-label="Видалити з бажань">♡</button>
+        
+                <div class="acc-wish-imgwrap">
+                  <img src="img/product-1.jpg" alt="Neotivo Lift Face 5 мл" class="acc-wish-img">
+                </div>
+        
+                <h3 class="acc-wish-name">Neotivo Lift Face 5&nbsp;мл</h3>
+        
+                <div class="acc-wish-price-row">
+                  <span class="acc-wish-price">4 963 грн.</span>
+                </div>
+        
+                <div class="acc-wish-stock">Товар в наявності</div>
+        
+                <div class="acc-wish-actions">
+                  <button class="acc-wish-cart" type="button" aria-label="Додати в корзину">🛍</button>
+                  <button class="acc-wish-buy" type="button">Купити</button>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+          
+      </section>
+    </div>
+    <section class="acc-tab" data-acc-tab="orders">
+      <div class="acc-orders">
+    
+        <div class="acc-orders__filters" aria-label="Сортування">
+          <span class="acc-orders__label">Сортувати по:</span>
+    
+          <button class="acc-orders__filter is-active" type="button" data-orders-filter="all">все</button>
+          <button class="acc-orders__filter" type="button" data-orders-filter="delivered">доставлено</button>
+          <button class="acc-orders__filter" type="button" data-orders-filter="processing">в обробці</button>
+          <button class="acc-orders__filter" type="button" data-orders-filter="canceled">скасовано</button>
+        </div>
+    
+        <div class="acc-orders__list" data-orders-list>
+    
+          <article class="acc-order" data-order-status="processing">
+            <button class="acc-order__head" type="button" data-order-toggle aria-expanded="false">
+              <div class="acc-order__left">
+                <div class="acc-order__top">
+                  <span class="acc-order__num">Замовлення №3154131</span>
+                  <span class="acc-order__sep">•</span>
+                  <span class="acc-order__date">22.10.2025</span>
+                  <span class="acc-order__status acc-order__status--processing">в обробці</span>
+                </div>
+    
+                <div class="acc-order__thumbs" aria-hidden="true">
+                  <img class="acc-order__thumb" src="img/product-1.jpg" alt="">
+                  <img class="acc-order__thumb" src="img/product-2.jpg" alt="">
+                  <img class="acc-order__thumb" src="img/product-1.jpg" alt="">
+                </div>
+              </div>
+    
+              <div class="acc-order__right">
+                <div class="acc-order__sum">
+                  <span class="acc-order__sum-label">Сума замовлення:</span>
+                  <span class="acc-order__sum-val">2 200 грн.</span>
+                </div>
+                <span class="acc-order__chev" aria-hidden="true">▾</span>
+              </div>
+            </button>
+    
+            <div class="acc-order__body" hidden>
+              <div class="acc-order__info">
+                <div class="acc-order__info-col">
+                  <div class="acc-order__info-row"><span>Спосіб доставки</span><b>Кур’єр</b></div>
+                  <div class="acc-order__info-row"><span>Адреса доставки</span><b>Нове пошта №3, м. Харків, вул. Слова Українки 19</b></div>
+                  <div class="acc-order__info-row"><span>Спосіб оплати</span><b>Картою при отриманні</b></div>
+                </div>
+    
+                <div class="acc-order__info-col acc-order__info-col--sum">
+                  <div class="acc-order__sum-big">
+                    <span>Сума замовлення:</span>
+                    <b>2 200 грн.</b>
+                  </div>
+                </div>
+              </div>
+    
+              <div class="acc-order__items">
+                <div class="acc-order-item">
+                  <img class="acc-order-item__img" src="img/product-1.jpg" alt="">
+                  <div class="acc-order-item__meta">
+                    <a class="acc-order-item__name" href="#">Антицелюлітний гель Frost Line без гліколіду 30 г</a>
+                    <div class="acc-order-item__small">
+                      <span>Бренд: <b>RENEW</b></span>
+                      <span>Артикул: <b>15646</b></span>
+                    </div>
+                  </div>
+                  <div class="acc-order-item__right">
+                    <div class="acc-order-item__qty">Кількість: <b>2 шт.</b></div>
+                    <div class="acc-order-item__price"><b>1 900 грн.</b></div>
+                  </div>
+                </div>
+    
+                <div class="acc-order-item">
+                  <img class="acc-order-item__img" src="img/product-2.jpg" alt="">
+                  <div class="acc-order-item__meta">
+                    <a class="acc-order-item__name" href="#">Мезопрепарат EYE GLOW Neotivo 5×5 мл</a>
+                    <div class="acc-order-item__small">
+                      <span>Бренд: <b>RENEW</b></span>
+                      <span>Артикул: <b>15646</b></span>
+                    </div>
+                  </div>
+                  <div class="acc-order-item__right">
+                    <div class="acc-order-item__qty">Кількість: <b>1 шт.</b></div>
+                    <div class="acc-order-item__price"><b>1 900 грн.</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+    
+          <article class="acc-order" data-order-status="delivered">
+            <button class="acc-order__head" type="button" data-order-toggle aria-expanded="false">
+              <div class="acc-order__left">
+                <div class="acc-order__top">
+                  <span class="acc-order__num">Замовлення №3154131</span>
+                  <span class="acc-order__sep">•</span>
+                  <span class="acc-order__date">22.10.2025</span>
+                  <span class="acc-order__status acc-order__status--delivered">доставлено</span>
+                </div>
+    
+                <div class="acc-order__thumbs" aria-hidden="true">
+                  <img class="acc-order__thumb" src="img/product-2.jpg" alt="">
+                  <img class="acc-order__thumb" src="img/product-1.jpg" alt="">
+                </div>
+              </div>
+    
+              <div class="acc-order__right">
+                <div class="acc-order__sum">
+                  <span class="acc-order__sum-label">Сума замовлення:</span>
+                  <span class="acc-order__sum-val">3 800 грн.</span>
+                </div>
+                <span class="acc-order__chev" aria-hidden="true">▾</span>
+              </div>
+            </button>
+    
+            <div class="acc-order__body" hidden>
+              <div class="acc-order__info">
+                <div class="acc-order__info-col">
+                  <div class="acc-order__info-row"><span>Спосіб доставки</span><b>Нова пошта</b></div>
+                  <div class="acc-order__info-row"><span>Адреса доставки</span><b>Відділення №5</b></div>
+                  <div class="acc-order__info-row"><span>Спосіб оплати</span><b>Карткою онлайн</b></div>
+                </div>
+    
+                <div class="acc-order__info-col acc-order__info-col--sum">
+                  <div class="acc-order__sum-big">
+                    <span>Сума замовлення:</span>
+                    <b>3 800 грн.</b>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+    
+        </div>
+      </div>
+    </section>
+    
+    <section class="acc-tab" data-acc-tab="address">
+      <div class="acc-address">
+    
+        <div class="acc-address__head">
+          <h3 class="acc-address__title">Адреса доставки</h3>
+        </div>
+    
+        <div class="acc-address__list">
+          <div class="acc-address__row" data-address-row>
+            <div class="acc-address__label">Адрес №1</div>
+            <div class="acc-address__value">
+              Нова пошта №45<br>
+              м. Харків, 108828,<br>
+              вул. Слава України 19
+            </div>
+            <button class="acc-address__edit" type="button" aria-label="Редагувати адресу" data-address-edit>
+              ✎
+            </button>
+          </div>
+    
+          <div class="acc-address__row" data-address-row>
+            <div class="acc-address__label">Адрес №2</div>
+            <div class="acc-address__value">
+              Харківська область, м. Харків,<br>
+              пер. Френча, буд. 9, кв. 23
+            </div>
+            <button class="acc-address__edit" type="button" aria-label="Редагувати адресу" data-address-edit>
+              ✎
+            </button>
+          </div>
+        </div>
+    
+        <div class="acc-address-form" data-address-form hidden>
+          <form class="acc-address-form__grid" action="#" method="post">
+            <label class="acc-afield">
+              <span class="acc-afield__label">Регіон</span>
+              <select class="acc-aselect">
+                <option>Обрати регіон</option>
+                <option>Харківська область</option>
+                <option>Київська область</option>
+              </select>
+            </label>
+    
+            <label class="acc-afield">
+              <span class="acc-afield__label">Місто</span>
+              <select class="acc-aselect">
+                <option>Обрати місто</option>
+                <option>Харків</option>
+                <option>Київ</option>
+              </select>
+            </label>
+    
+            <label class="acc-afield">
+              <span class="acc-afield__label">Вулиця</span>
+              <select class="acc-aselect">
+                <option>Обрати вулицю</option>
+                <option>Слава України</option>
+                <option>Френча</option>
+              </select>
+            </label>
+    
+            <div class="acc-address-form__row3">
+              <label class="acc-afield">
+                <span class="acc-afield__label">Дім</span>
+                <input class="acc-ainput" type="text" />
+              </label>
+    
+              <label class="acc-afield">
+                <span class="acc-afield__label">Квартира</span>
+                <input class="acc-ainput" type="text" />
+              </label>
+    
+              <label class="acc-afield">
+                <span class="acc-afield__label">Індекс</span>
+                <input class="acc-ainput" type="text" inputmode="numeric" />
+              </label>
+            </div>
+    
+            <div class="acc-address-form__actions">
+              <button class="acc-save acc-save--wide" type="submit">Зберегти</button>
+              <button class="acc-cancel" type="button" data-address-cancel>Відмінити</button>
+            </div>
+          </form>
+        </div>
+    
+      </div>
+    </section>
+    
+
+  </main>
+
+<footer class="site-footer">
+
+  <!-- ===================ФУТЕР=================== -->
+  <section class="footer-instagram">
+      <div class="container footer-instagram__container">
+
+          <div class="footer-instagram__label">
+              Instagram
+          </div>
+
+          <div class="footer-instagram__list">
+            <a href="#" class="footer-instagram__item
+              ">
+                  <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+              </a>
+
+              <a href="#" class="footer-instagram__item
+              ">
+                  <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+              </a>
+              <a href="#" class="footer-instagram__item">
+                  <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+              </a>
+          </div>
+      </div>
+  </section>
+
+  <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+  <div class="container site-footer__top">
+
+      <div class="site-footer__col site-footer__col--logo">
+          <div class="footer-logo">
+              <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+          </div>
+          <p class="site-footer__text">
+              Профессиональная косметика и<br>
+              препараты для эстетической медицины.
+          </p>
+      </div>
+
+      <div class="site-footer__col">
+          <div class="footer-title">Онлайн-магазин</div>
+          <ul class="footer-menu">
+              <li><a href="#">Мезопрепараты</a></li>
+              <li><a href="#">Филлеры</a></li>
+              <li><a href="#">Ботулотоксины</a></li>
+              <li><a href="#">Препараты для волос</a></li>
+              <li><a href="#">Альгинатные маски</a></li>
+              <li><a href="#">Витаминные комплексы</a></li>
+          </ul>
+      </div>
+
+      <div class="site-footer__col">
+          <div class="footer-title">Про компанию</div>
+          <ul class="footer-menu">
+              <li><a href="#">Контакты</a></li>
+              <li><a href="#">Партнёрам</a></li>
+              <li><a href="#">Бренды</a></li>
+              <li><a href="#">Блог</a></li>
+              <li><a href="#">Реквизиты и оферта</a></li>
+          </ul>
+      </div>
+
+      <div class="site-footer__col site-footer__col--account">
+          <div class="footer-title">Личный кабинет</div>
+          <ul class="footer-menu">
+              <li><a href="#">Вход</a></li>
+              <li><a href="#">Регистрация</a></li>
+              <li><a href="#">Мои заказы</a></li>
+              <li><a href="#">Избранное</a></li>
+              <li><a href="#">Уведомления</a></li>
+          </ul>
+
+          <div class="footer-social">
+              <a href="#" class="footer-social__item">VK</a>
+              <a href="#" class="footer-social__item">IG</a>
+              <a href="#" class="footer-social__item">YT</a>
+          </div>
+
+          <div class="footer-payments">
+            <button class="pay-img-btn">
+              <img src="img/apple-pay.png" alt="">
+          </button>
+          
+          <button class="pay-img-btn">
+            <img src="img/google-pay.png" alt="">
+        </button>
+        
+          </div>
+      </div>
+
+  </div>
+
+  <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+  <div class="site-footer__bottom">
+      <div class="container site-footer__bottom-inner">
+          <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+          <div class="site-footer__copy">
+              © <span class="js-current-year">2025</span> WISTERIA
+          </div>
+      </div>
+  </div>
+</footer>
+  <!-- AUTH MODAL -->
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="authModalTitle" tabindex="-1">
+      <button class="modal__close" type="button" aria-label="Закрити" data-close-modal>×</button>
+
+      <div class="auth-tabs" role="tablist" aria-label="Авторизація">
+        <button class="auth-tabs__btn" type="button" role="tab"
+                aria-selected="true" aria-controls="authPanelLogin" id="authTabLogin"
+                data-auth-tab="login">Вхід</button>
+
+        <button class="auth-tabs__btn" type="button" role="tab"
+                aria-selected="false" aria-controls="authPanelRegister" id="authTabRegister"
+                data-auth-tab="register">Реєстрація</button>
+      </div>
+
+      <h2 class="auth-title" id="authModalTitle">Реєстрація</h2>
+      <p class="auth-subtitle">Косметолог</p>
+
+      <div class="auth-panels">
+        <section class="auth-panel" id="authPanelLogin" role="tabpanel" aria-labelledby="authTabLogin" hidden>
+          <form class="auth-form" autocomplete="on">
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" type="email" name="email" placeholder="Email" required>
+            </label>
+  
+            <label class="field">
+              <span class="field__label">Пароль</span>
+              <input class="field__input" type="password" name="password" placeholder="Пароль" minlength="6" required>
+            </label>
+  
+            <button class="btn btn--primary" type="submit">Увійти</button>
+  
+            <div class="auth-bottom">
+              <a class="auth-link" href="#" data-auth-switch="register">Ще не маєте акаунта?</a>
+              <a class="auth-link" href="#">Забули пароль?</a>
+            </div>
+          </form>
+        </section>
+  
+
+        <section class="auth-panel" id="authPanelRegister" role="tabpanel" aria-labelledby="authTabRegister">
+          <form class="auth-form" autocomplete="on">
+            <label class="field">
+              <span class="field__label">Ім’я</span>
+              <input class="field__input" type="text" name="name" placeholder="Ім’я" required>
+            </label>
+  
+            <label class="field">
+              <span class="field__label">Номер телефону</span>
+              <input class="field__input" type="tel" name="phone" placeholder="Номер телефону" inputmode="tel" required>
+            </label>
+  
+            <label class="field">
+              <span class="field__label">Пароль</span>
+              <input class="field__input" type="password" name="password" placeholder="Пароль" minlength="6" required>
+            </label>
+  
+            <label class="field">
+              <span class="field__label">Пароль повторити</span>
+              <input class="field__input" type="password" name="password_repeat" placeholder="Пароль повторити" minlength="6" required>
+            </label>
+  
+            <p class="auth-hint">Додати сертифікат про освіту в косметології</p>
+  
+            <label class="upload">
+              <input class="upload__input" type="file" name="certificate" accept=".jpg,.jpeg,.png,.pdf">
+              <span class="upload__box">
+                Перетягніть сюди сертифікат<br>
+                або оберіть файл
+              </span>
+            </label>
+  
+            <button class="btn btn--primary" type="submit">Зареєструватися</button>
+  
+            <div class="auth-bottom">
+              <a class="auth-link" href="#" data-auth-switch="login">Уже є акаунт?</a>
+              <a class="auth-link" href="#" data-auth-switch="login">Забули пароль?</a>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACCOUNT MENU MODAL -->
+  <div class="modal acc-modal" id="accountMenuModal" aria-hidden="true">
+    <div class="modal__overlay" data-acc-close></div>
+
+    <div class="acc-menu-dialog" role="dialog" aria-modal="true" tabindex="-1">
+      <button class="acc-menu-header" type="button" data-acc-close aria-label="Закрити меню">
+        <span class="acc-menu-header__left">
+          <span class="acc-menu-header__icon" aria-hidden="true">...</span>
+          <span data-acc-mobile-title>Дані професіонала</span>
+        </span>
+        <span class="acc-menu-header__chev" aria-hidden="true">...</span>
+      </button>
+
+      <div class="acc-menu-list">
+        <a class="acc-menu-item acc-menu-item--active" href="#" data-acc-nav="profile" data-acc-title="Дані професіонала">
+          <span class="acc-menu-item__ico" aria-hidden="true">...</span>
+          Дані професіонала
+        </a>
+
+        <a class="acc-menu-item" href="#" data-acc-nav="wishlist" data-acc-title="Список бажань">
+          <span class="acc-menu-item__ico" aria-hidden="true">♡</span>
+          Список бажань
+        </a>
+
+        <a class="acc-menu-item" href="#" data-acc-nav="orders" data-acc-title="Історія замовлень">
+          <span class="acc-menu-item__ico" aria-hidden="true">👜</span>
+          Історія замовлень
+        </a>
+
+        <a class="acc-menu-item" href="#" data-acc-nav="address" data-acc-title="Адреса доставки">
+          <span class="acc-menu-item__ico" aria-hidden="true">📍</span>
+          Адреса доставки
+        </a>
+
+        <a class="acc-menu-item" href="index.html">
+          <span class="acc-menu-item__ico" aria-hidden="true">⟵</span>
+          Вихід
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PASSWORD MODAL -->
+  <div class="modal acc-modal" id="passwordModal" aria-hidden="true">
+    <div class="modal__overlay" data-pass-close></div>
+
+    <div class="acc-pass-dialog" role="dialog" aria-modal="true" aria-labelledby="passTitle" tabindex="-1">
+      <h2 class="acc-pass-title" id="passTitle">Пароль</h2>
+
+      <form class="acc-pass-form" action="#" method="post">
+        <label class="acc-field">
+          <span class="sr-only">Старий пароль</span>
+          <input class="acc-input acc-input--big" type="password" name="old_password" placeholder="Старий пароль" minlength="6" />
+        </label>
+
+        <label class="acc-field">
+          <span class="sr-only">Новий пароль</span>
+          <input class="acc-input acc-input--big" type="password" name="new_password" placeholder="Новий пароль" minlength="6" />
+        </label>
+
+        <label class="acc-field">
+          <span class="sr-only">Підтвердження пароля</span>
+          <input class="acc-input acc-input--big" type="password" name="new_password_confirm" placeholder="Підтвердження пароля" minlength="6" />
+        </label>
+
+        <p class="acc-pass-hint">Пароль має бути не менше 6 символів</p>
+
+        <div class="acc-pass-actions">
+          <button class="acc-save acc-save--wide" type="submit">Зберегти</button>
+          <button class="acc-cancel" type="button" data-pass-close>Скасувати</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Service-tips</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Montserrat+Alternates:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Yi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <!-- TOP (white) -->
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <!-- Logo -->
+        <a class="header-logo" href="index.html" aria-label="Wisteria home">
+          <img class="header-logo__img" src="img/logo-wisteria.png" alt="Wisteria">
+        </a>
+  
+        <!-- Desktop search (center) -->
+        <form class="header-search header-search--desktop" action="#" method="get" role="search">
+          <label class="sr-only" for="q-desktop">Search</label>
+          <input
+            id="q-desktop"
+            class="header-search__input"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+  
+        <!-- Right controls -->
+        <div class="header-controls">
+          <!-- Lang switch (desktop only; hidden on <=997px) -->
+          <div class="lang-switch" aria-label="Language switch">
+            <button
+              type="button"
+              class="lang-switch__btn lang-switch__btn--active"
+              data-lang="ua"
+              data-i18n="lang_ua"
+            >укр</button>
+  
+            <span class="lang-switch__divider" aria-hidden="true">|</span>
+  
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              data-i18n="lang_en"
+            >eng</button>
+          </div>
+  
+          <!-- Icons -->
+          <div class="header-icons" aria-label="User actions">
+            <button class="header-icon" type="button" aria-label="Account">
+              <span class="header-icon__glyph" aria-hidden="true">👤</span>
+            </button>
+  
+            <a class="header-icon" href="account.html#wishlist" aria-label="Favorites">
+              <span class="header-icon__glyph" aria-hidden="true">♡</span>
+            </a>
+            
+  
+            <a class="header-icon header-icon--cart" href="cart.html" aria-label="Cart">
+              <span class="header-icon__glyph" aria-hidden="true">🛍</span>
+              <span class="header-icon__badge" aria-label="Cart items">1</span>
+            </a>
+            
+  
+            <!-- Desktop burger (shows on desktop row) -->
+            <button class="header-burger header-burger--desktop" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+              <span class="burger-lines" aria-hidden="true">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PINK BAR (mobile: burger + search) -->
+    <div class="header-pinkbar">
+      <div class="container header-pinkbar__inner">
+        <button class="header-burger header-burger--mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="headerNav">
+          <span class="burger-lines" aria-hidden="true">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </span>
+        </button>
+  
+        <form class="header-search header-search--mobile" action="#" method="get" role="search">
+          <label class="sr-only" for="q-mobile">Search</label>
+          <input
+            id="q-mobile"
+            class="header-search__input header-search__input--mobile"
+            type="search"
+            name="q"
+            data-i18n-placeholder="search_placeholder"
+            placeholder="Пошук"
+            autocomplete="off"
+          >
+          <button class="header-search__btn header-search__btn--mobile" type="submit" aria-label="Search">
+            <span class="header-search__btn-icon" aria-hidden="true">🔍</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  
+    <!-- NAV (pink links on desktop; hidden on mobile unless burger toggled) -->
+    <nav class="header-nav" id="headerNav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="about.html" data-i18n="nav_about">Про компанію</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="products.html" data-i18n="nav_all_products">Всі продукти</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="services.html" data-i18n="nav_services">Косметологічні послуги</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="seminars.html" data-i18n="nav_seminars">Навчальні семінари</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav__link" href="#" data-i18n="nav_injections">Інʼєкційні препарати</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="service-tips">
+      <div class="service-tips__container">
+        <div class="service-hero">
+          <div class="service-hero__content">
+            <div class="service-hero__title-row">
+              <h1 class="service-hero__title">Мезотерапія обличчя</h1>
+            </div>
+  
+            <div class="service-hero__text">
+              <p>
+                Мезотерапія обличчя — косметологічна процедура, яка передбачає ін’єкцію препаратів у дерму —
+                середній шар шкіри. Цей метод ефективний для боротьби з тьмяним кольором обличчя, першими
+                ознаками старіння, розширеними порами та іншими проблемами.
+              </p>
+              <p>
+                Для процедури використовуються дуже тонкі, добре заточені голки, що робить процедуру практично
+                безболісною. Завдяки цілеспрямованому впливу досягається максимальна концентрація корисних
+                речовин у проблемній зоні.
+              </p>
+            </div>
+  
+            <a class="service-hero__price" href="contacts.html">
+              Вартість процедури: від 1300 грн.
+            </a>
+            <div class="service-hero__note">
+              Ціна залежить від типу шкіри та використовуваних препаратів.
+            </div>
+          </div>
+  
+          <div class="service-hero__media">
+            <img class="service-hero__img" src="img/service-tips-hero.jpg" alt="Мезотерапія обличчя">
+          </div>
+        </div>
+  
+        <div class="service-info">
+          <div class="service-beforeafter">
+            <div class="service-beforeafter__frame">
+              <img class="service-beforeafter__img" src="img/service-tips-before.jpg" alt="Результат">
+            </div>
+            <div class="service-beforeafter__caption">Результат після проведення 3 процедур</div>
+          </div>
+  
+          <div class="service-specs">
+            <div class="service-specs__title-row">
+              <h2 class="service-specs__title">Основні характеристики мезотерапії обличчя:</h2>
+              <span class="service-specs__tag">H2</span>
+            </div>
+  
+            <ul class="service-specs__list">
+              <li><b>Час обробки:</b> 20–30 хвилин.</li>
+              <li><b>Анестезія:</b> зазвичай не потрібна (за бажанням).</li>
+              <li><b>Кількість сеансів:</b> рекомендовано 4–6 сеансів.</li>
+              <li><b>Тривалість ефекту:</b> від 4 до 6 місяців.</li>
+              <li><b>Мета:</b> оновлення та омолодження шкіри.</li>
+            </ul>
+          </div>
+        </div>
+  
+      </div>
+    </section>
+  
+    <section class="service-gallery-new">
+      <div class="service-tips__container">
+        <div class="section-head">
+          <h2 class="section-head__title">Галерея</h2>
+          <span class="section-head__tag">H1</span>
+        </div>
+    
+        <div class="gslider" data-gslider="gallery">
+          <button class="gslider__arrow gslider__arrow--prev" type="button" aria-label="Prev">‹</button>
+    
+          <div class="gslider__viewport">
+            <div class="gslider__track">
+    
+              <div class="gslider__page">
+                <div class="gslider__cards">
+                  <a class="gslider__card" href="#"><img src="img/gallery-1.jpg" alt="Галерея 1"></a>
+                  <a class="gslider__card" href="#"><img src="img/gallery-2.jpg" alt="Галерея 2"></a>
+                  <a class="gslider__card" href="#"><img src="img/gallery-3.jpg" alt="Галерея 3"></a>
+                </div>
+              </div>
+    
+              <div class="gslider__page">
+                <div class="gslider__cards">
+                  <a class="gslider__card" href="#"><img src="img/gallery-1.jpg" alt="Галерея 1"></a>
+                  <a class="gslider__card" href="#"><img src="img/gallery-2.jpg" alt="Галерея 2"></a>
+                  <a class="gslider__card" href="#"><img src="img/gallery-3.jpg" alt="Галерея 3"></a>
+                </div>
+              </div>
+    
+              <div class="gslider__page">
+                <div class="gslider__cards">
+                  <a class="gslider__card" href="#"><img src="img/gallery-1.jpg" alt="Галерея 1"></a>
+                  <a class="gslider__card" href="#"><img src="img/gallery-2.jpg" alt="Галерея 2"></a>
+                  <a class="gslider__card" href="#"><img src="img/gallery-3.jpg" alt="Галерея 3"></a>
+                </div>
+              </div>
+    
+            </div>
+          </div>
+    
+          <button class="gslider__arrow gslider__arrow--next" type="button" aria-label="Next">›</button>
+    
+          <div class="gslider__dots" aria-label="Pagination"></div>
+        </div>
+      </div>
+    </section>
+    
+  
+    <section class="service-reviews">
+      <div class="service-tips__container">
+        <div class="section-head section-head--center">
+          <h2 class="section-head__title">Відгуки наших клієнтів</h2>
+          <span class="section-head__tag">H1</span>
+        </div>
+  
+        <div class="reviews" data-slider="reviews">
+          <div class="reviews__viewport">
+            <div class="reviews__track">
+              <div class="reviews__page">
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-1.jpg" alt="Катерина Возняк"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Після курсу мезотерапії шкіра просто ожила! Колір став рівномірним, шкіра м’яка й пружна.
+                        Дуже сподобалось, що ефект природний.
+                      </div>
+                      <div class="review-card__name">Катерина Возняк</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-2.jpg" alt="Андрій Прохоров"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Корбіомезотерапія. Процедура незвична, але результатом задоволений: шкіра стала більш пружною,
+                        зморшки менш помітні.
+                      </div>
+                      <div class="review-card__name">Андрій Прохоров</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-3.jpg" alt="Настя Коротька"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Довго боялась чистки, але даремно. Майстер усе зробила акуратно, без болю. Через кілька днів
+                        шкіра стала гладенькою.
+                      </div>
+                      <div class="review-card__name">Настя Коротька</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-4.jpg" alt="Марія Корнєєва"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Після зими шкіра була суха та втомлена. Після біоревіталізації зволоження стало помітним,
+                        буквально через кілька днів.
+                      </div>
+                      <div class="review-card__name">Марія Корнєєва</div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+  
+              <div class="reviews__page">
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-1.jpg" alt="Катерина Возняк"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Після курсу мезотерапії шкіра просто ожила! Колір став рівномірним, шкіра м’яка й пружна.
+                        Дуже сподобалось, що ефект природний.
+                      </div>
+                      <div class="review-card__name">Катерина Возняк</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-2.jpg" alt="Андрій Прохоров"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Корбіомезотерапія. Процедура незвична, але результатом задоволений: шкіра стала більш пружною,
+                        зморшки менш помітні.
+                      </div>
+                      <div class="review-card__name">Андрій Прохоров</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-3.jpg" alt="Настя Коротька"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Довго боялась чистки, але даремно. Майстер усе зробила акуратно, без болю. Через кілька днів
+                        шкіра стала гладенькою.
+                      </div>
+                      <div class="review-card__name">Настя Коротька</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-4.jpg" alt="Марія Корнєєва"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Після зими шкіра була суха та втомлена. Після біоревіталізації зволоження стало помітним,
+                        буквально через кілька днів.
+                      </div>
+                      <div class="review-card__name">Марія Корнєєва</div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+  
+              <div class="reviews__page">
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-1.jpg" alt="Катерина Возняк"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Після курсу мезотерапії шкіра просто ожила! Колір став рівномірним, шкіра м’яка й пружна.
+                        Дуже сподобалось, що ефект природний.
+                      </div>
+                      <div class="review-card__name">Катерина Возняк</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-2.jpg" alt="Андрій Прохоров"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Корбіомезотерапія. Процедура незвична, але результатом задоволений: шкіра стала більш пружною,
+                        зморшки менш помітні.
+                      </div>
+                      <div class="review-card__name">Андрій Прохоров</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-3.jpg" alt="Настя Коротька"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Довго боялась чистки, але даремно. Майстер усе зробила акуратно, без болю. Через кілька днів
+                        шкіра стала гладенькою.
+                      </div>
+                      <div class="review-card__name">Настя Коротька</div>
+                    </div>
+                  </div>
+                </article>
+  
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div class="review-card__ava"><img src="img/rev-4.jpg" alt="Марія Корнєєва"></div>
+                    <div class="review-card__meta">
+                      <div class="review-card__text">
+                        Після зими шкіра була суха та втомлена. Після біоревіталізації зволоження стало помітним,
+                        буквально через кілька днів.
+                      </div>
+                      <div class="review-card__name">Марія Корнєєва</div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+  
+            </div>
+          </div>
+  
+          <div class="reviews__dots" aria-label="Pagination"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+
+    <!-- ===================ФУТЕР=================== -->
+    <section class="footer-instagram">
+        <div class="container footer-instagram__container">
+  
+            <div class="footer-instagram__label">
+                Instagram
+            </div>
+  
+            <div class="footer-instagram__list">
+              <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-0.jpg" alt="" class="footer-instagram__img">
+                </a>
+  
+                <a href="#" class="footer-instagram__item
+                ">
+                    <img src="img/instagram-1.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-2.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-3.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-4.jpg" alt="" class="footer-instagram__img">
+                </a>
+                <a href="#" class="footer-instagram__item">
+                    <img src="img/instagram-5.jpg" alt="" class="footer-instagram__img">
+                </a>
+            </div>
+        </div>
+    </section>
+  
+    <!-- =================== ОСНОВНАЯ ЧАСТЬ ФУТЕРА =================== -->
+    <div class="container site-footer__top">
+  
+        <div class="site-footer__col site-footer__col--logo">
+            <div class="footer-logo">
+                <img src="img/logo-wisteria.png" alt="" class="footer-logo__img">
+            </div>
+            <p class="site-footer__text">
+                Профессиональная косметика и<br>
+                препараты для эстетической медицины.
+            </p>
+        </div>
+  
+        <div class="site-footer__col">
+            <div class="footer-title">Онлайн-магазин</div>
+            <ul class="footer-menu">
+                <li><a href="#">Мезопрепараты</a></li>
+                <li><a href="#">Филлеры</a></li>
+                <li><a href="#">Ботулотоксины</a></li>
+                <li><a href="#">Препараты для волос</a></li>
+                <li><a href="#">Альгинатные маски</a></li>
+                <li><a href="#">Витаминные комплексы</a></li>
+            </ul>
+        </div>
+  
+        <div class="site-footer__col">
+            <div class="footer-title">Про компанию</div>
+            <ul class="footer-menu">
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Партнёрам</a></li>
+                <li><a href="#">Бренды</a></li>
+                <li><a href="#">Блог</a></li>
+                <li><a href="#">Реквизиты и оферта</a></li>
+            </ul>
+        </div>
+  
+        <div class="site-footer__col site-footer__col--account">
+            <div class="footer-title">Личный кабинет</div>
+            <ul class="footer-menu">
+                <li><a href="#">Вход</a></li>
+                <li><a href="#">Регистрация</a></li>
+                <li><a href="#">Мои заказы</a></li>
+                <li><a href="#">Избранное</a></li>
+                <li><a href="#">Уведомления</a></li>
+            </ul>
+  
+            <div class="footer-social">
+                <a href="#" class="footer-social__item">VK</a>
+                <a href="#" class="footer-social__item">IG</a>
+                <a href="#" class="footer-social__item">YT</a>
+            </div>
+  
+            <div class="footer-payments">
+              <button class="pay-img-btn">
+                <img src="img/apple-pay.png" alt="">
+            </button>
+            
+            <button class="pay-img-btn">
+              <img src="img/google-pay.png" alt="">
+          </button>
+          
+            </div>
+        </div>
+  
+    </div>
+  
+    <!-- =================== НИЖНЯЯ ЧАСТЬ =================== -->
+    <div class="site-footer__bottom">
+        <div class="container site-footer__bottom-inner">
+            <a href="#" class="site-footer__privacy">Политика конфиденциальности</a>
+            <div class="site-footer__copy">
+                © <span class="js-current-year">2025</span> WISTERIA
+            </div>
+        </div>
+    </div>
+  </footer>
+  
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+  </html>
