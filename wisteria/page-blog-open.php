@@ -11,7 +11,11 @@ get_header();
     <div class="blog-open__container">
       <?php if (have_posts()) : ?>
         <?php while (have_posts()) : the_post(); ?>
+          <?php $subtitle = function_exists('get_field') ? get_field('subtitle') : ''; ?>
           <h1 class="blog-open__page-title"><?php the_title(); ?></h1>
+          <?php if ($subtitle) : ?>
+            <p class="content__subtitle"><?php echo esc_html($subtitle); ?></p>
+          <?php endif; ?>
 
           <div class="blog-open__hero">
             <?php

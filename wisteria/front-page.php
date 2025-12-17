@@ -1,6 +1,16 @@
 <?php
 /* Template Name: Front Page */
 get_header();
+
+$hero_title        = function_exists('get_field') ? get_field('hero_title') : '';
+$hero_text         = function_exists('get_field') ? get_field('hero_text') : '';
+$hero_button_text  = function_exists('get_field') ? get_field('hero_button_text') : '';
+$hero_button_link  = function_exists('get_field') ? get_field('hero_button_link') : '';
+
+$hero_title       = $hero_title ?: 'Найкращий магазин косметики';
+$hero_text        = $hero_text ?: '100% натуральні інгредієнти без синтетичних добавок – ідеально для чутливої шкіри.';
+$hero_button_text = $hero_button_text ?: 'В каталог';
+$hero_button_link = $hero_button_link ?: '#';
 ?>
 <main>
     <section class="hero-section">
@@ -16,12 +26,12 @@ get_header();
               <div class="hero__inner">
                 <div class="hero__content">
                   <h1 class="hero__title" data-i18n="hero_title">
-                    Найкращий магазин косметики
+                    <?php echo esc_html($hero_title); ?>
                   </h1>
                   <p class="hero__text" data-i18n="hero_text">
-                    100% натуральні інгредієнти без синтетичних добавок – ідеально для чутливої шкіри.
+                    <?php echo esc_html($hero_text); ?>
                   </p>
-                  <a href="#" class="hero__button" data-i18n="hero_button">В каталог</a>
+                  <a href="<?php echo esc_url($hero_button_link); ?>" class="hero__button" data-i18n="hero_button"><?php echo esc_html($hero_button_text); ?></a>
                 </div>
               </div>
             </div>
